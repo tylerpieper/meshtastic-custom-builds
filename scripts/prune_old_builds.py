@@ -604,7 +604,9 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                 # Register / enrich device in devices_by_key
                 device_key = pio_target
                 if device_key not in devices_by_key:
-                    disp_name = mt_data.get("displayName") or variant_name.replace("_", " ").title()
+                    vcfg = custom_variants_config.get(variant_name, {}) or custom_variants_config.get(pio_target, {})
+                    any_vcfg = all_variants_config.get(variant_name, {}) or all_variants_config.get(pio_target, {})
+                    disp_name = any_vcfg.get("display_name") or mt_data.get("displayName") or variant_name.replace("_", " ").title()
                     # Disambiguate Heltec Mesh Pocket 5000 vs 10000
                     if pio_target == "heltec-mesh-pocket-5000" and "5000" not in disp_name:
                         disp_name = f"{disp_name} (5000mAh)"
@@ -619,8 +621,6 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                             hw_model = next_fallback_hw
                             next_fallback_hw += 1
 
-                    vcfg = custom_variants_config.get(variant_name, {}) or custom_variants_config.get(pio_target, {})
-                    any_vcfg = all_variants_config.get(variant_name, {}) or all_variants_config.get(pio_target, {})
                     custom_desc = vcfg.get("description", "")
                     custom_url = vcfg.get("repo_url", "")
                     has_mui = bool(mt_data.get("has_mui", False) or any_vcfg.get("has_mui", False))

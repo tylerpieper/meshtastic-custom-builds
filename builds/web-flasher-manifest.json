@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T20:38:46Z",
+  "generatedAt": "2026-11-28T16:18:28Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -26,7 +26,7 @@
       "key": "heltec-mesh-node-t096",
       "platformioTarget": "heltec-mesh-node-t096",
       "variantName": "heltec-t096",
-      "displayName": "Heltec Mesh Node 096",
+      "displayName": "Heltec Mesh Node T096",
       "architecture": "nrf52840",
       "hwModel": 127,
       "hwModelSlug": "HELTEC_MESH_NODE_T096",
@@ -1885,31 +1885,6 @@
             "mtJson": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.2.d5f1619.mt.json",
             "uf2File": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.2.d5f1619.uf2",
             "otaZip": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.2.d5f1619-ota.zip"
-          }
-        ]
-      },
-      {
-        "id": "alpha-v2.8.2.d5f1619/pr-12084 - Station G3 LNA",
-        "title": "2.8.2.d5f1619/Station-G3-LNA",
-        "version": "2.8.2.d5f1619",
-        "channel": "alpha",
-        "profile": "pr-12084 - Station G3 LNA",
-        "shortProfile": "Station-G3-LNA",
-        "summary": "Software control for Station G3 discrete LNA via FEM interface",
-        "description": "Upstream PR #12084: Software control for Station G3 discrete LNA via FEM interface",
-        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.2.d5f1619/pr-12084%20-%20Station%20G3%20LNA/README.md",
-        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.2.d5f1619/pr-12084%20-%20Station%20G3%20LNA",
-        "upstreamNotes": "## \ud83d\udc1b Bug fixes and maintenance\n\n- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.2.d5f1619",
-        "targets": [
-          {
-            "board": "station-g3",
-            "variantName": "station-g3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.2.d5f1619/pr-12084 - Station G3 LNA/station-g3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.2.d5f1619/pr-12084%20-%20Station%20G3%20LNA/station-g3",
-            "mtJson": "firmware-station-g3-2.8.2.d5f1619.mt.json",
-            "factoryBin": "firmware-station-g3-2.8.2.d5f1619.factory.bin",
-            "updateBin": "firmware-station-g3-2.8.2.d5f1619.bin"
           }
         ]
       },
