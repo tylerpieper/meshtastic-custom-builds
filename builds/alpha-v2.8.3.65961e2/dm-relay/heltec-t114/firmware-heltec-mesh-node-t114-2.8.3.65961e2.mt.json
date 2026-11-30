@@ -1,0 +1,47 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795996800,
+  "platformioTarget": "heltec-mesh-node-t114",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.3.65961e2.elf",
+      "md5": "e8aa765e643c5cb8921fd4dbe1e0cd41",
+      "bytes": 1212676
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.3.65961e2.hex",
+      "md5": "b8e8c70fa7d89665f6bf44edc0cb0ee3",
+      "bytes": 2102021
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.3.65961e2.uf2",
+      "md5": "b22a15ed8fbb78a65db96c76a5b7c4f4",
+      "bytes": 1495040
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.3.65961e2-ota.zip",
+      "md5": "84085aafdf3b0d5140249666d6cae817",
+      "bytes": 748315
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105440,
+  "flash_bytes": 747296,
+  "hwModel": 69,
+  "hwModelSlug": "HELTEC_MESH_NODE_T114",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec Mesh Node T114",
+  "supportLevel": 1,
+  "images": [
+    "heltec-mesh-node-t114.svg",
+    "heltec-mesh-node-t114-case.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

@@ -1,0 +1,89 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795996800,
+  "platformioTarget": "tbeam",
+  "mcu": "esp32",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-tbeam-2.8.3.65961e2.elf",
+      "md5": "f538dbefb29d0d70936741bba1f2254b",
+      "bytes": 41844916
+    },
+    {
+      "name": "firmware-tbeam-2.8.3.65961e2.bin",
+      "md5": "08605fb29f32c0d660c71d70d62eb6bf",
+      "bytes": 2090096,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-tbeam-2.8.3.65961e2.factory.bin",
+      "md5": "edd30151dd6298544de6387ac50e40b3",
+      "bytes": 2155632
+    },
+    {
+      "name": "littlefs-tbeam-2.8.3.65961e2.bin",
+      "md5": "b3c3c59d19b888d18bb793bf9838de82",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 109300,
+  "flash_bytes": 2114766,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 4,
+  "hwModelSlug": "TBEAM",
+  "architecture": "esp32",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Beam",
+  "supportLevel": 3,
+  "images": [
+    "tbeam.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ]
+}

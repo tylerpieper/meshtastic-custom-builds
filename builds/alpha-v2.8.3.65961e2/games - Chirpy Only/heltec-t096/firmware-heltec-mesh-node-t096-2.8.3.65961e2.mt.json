@@ -1,0 +1,47 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795996800,
+  "platformioTarget": "heltec-mesh-node-t096",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-node-t096-2.8.3.65961e2.elf",
+      "md5": "afaf79b98e35bfe1a39869c56e12dc23",
+      "bytes": 1233796
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t096-2.8.3.65961e2.hex",
+      "md5": "de66aacfc6a1c91695b5a7636b994b1c",
+      "bytes": 2130535
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t096-2.8.3.65961e2.uf2",
+      "md5": "4ed1acacd77ab79cb80ddc465cde6710",
+      "bytes": 1515008
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t096-2.8.3.65961e2-ota.zip",
+      "md5": "2444f4c8909208a71b2f291b011b3ba3",
+      "bytes": 758450
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105656,
+  "flash_bytes": 757432,
+  "hwModel": 127,
+  "hwModelSlug": "HELTEC_MESH_NODE_T096",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec Mesh Node 096",
+  "supportLevel": 1,
+  "images": [
+    "heltec-mesh-node-t096.svg",
+    "heltec-mesh-node-t096-case.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

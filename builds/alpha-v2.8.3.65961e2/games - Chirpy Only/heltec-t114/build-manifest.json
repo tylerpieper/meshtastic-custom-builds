@@ -1,0 +1,25 @@
+{
+  "tag": "v2.8.3.65961e2",
+  "channel": "alpha",
+  "build_type": "games - Chirpy Only",
+  "variant_name": "heltec-t114",
+  "pio_env": "heltec-mesh-node-t114",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "games-conditional.patch",
+  "build_flags": "-D BASEUI_HAS_GAMES=1 -D GAMES_ENABLE_SNAKE=0 -D GAMES_ENABLE_TETRIS=0 -D GAMES_ENABLE_BREAKOUT=0 -D GAMES_ENABLE_CHIRPY=1",
+  "upstream_commit": "65961e2cd524f1746e855357c1991a9d3f639892",
+  "build_timestamp": "2026-11-30T04:19:39Z",
+  "output_subpath": "builds/alpha-v2.8.3.65961e2/games - Chirpy Only/heltec-t114",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-mesh-node-t114-2.8.3.65961e2-ota.zip",
+    "firmware-heltec-mesh-node-t114-2.8.3.65961e2.hex",
+    "firmware-heltec-mesh-node-t114-2.8.3.65961e2.mt.json",
+    "firmware-heltec-mesh-node-t114-2.8.3.65961e2.uf2"
+  ]
+}

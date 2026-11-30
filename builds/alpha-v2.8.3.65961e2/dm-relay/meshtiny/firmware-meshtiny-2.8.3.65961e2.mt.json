@@ -1,0 +1,37 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795996800,
+  "platformioTarget": "meshtiny",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-meshtiny-2.8.3.65961e2.elf",
+      "md5": "903bd6e4ce11269a49836a77bb19bce8",
+      "bytes": 1134568
+    },
+    {
+      "name": "firmware-meshtiny-2.8.3.65961e2.hex",
+      "md5": "372886f1506459730e3cf48911ac7266",
+      "bytes": 1940049
+    },
+    {
+      "name": "firmware-meshtiny-2.8.3.65961e2.uf2",
+      "md5": "62eb39dfde597d9e6512aedffb8185a2",
+      "bytes": 1379840
+    },
+    {
+      "name": "firmware-meshtiny-2.8.3.65961e2-ota.zip",
+      "md5": "2de6bc9684e2217a5271ed6da08fbd0e",
+      "bytes": 690653
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96064,
+  "flash_bytes": 689712,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "meshtiny",
+  "activelySupported": false
+}
