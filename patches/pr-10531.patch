@@ -1,24 +1,22 @@
 diff --git a/src/configuration.h b/src/configuration.h
-index 5da3c7c..f2db291 100644
 --- a/src/configuration.h
 +++ b/src/configuration.h
-@@ -93,6 +93,11 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+@@ -91,6 +91,11 @@
+ // Pre-hop drop handling (compile-time flag).
+ #ifndef MESHTASTIC_PREHOP_DROP
  #define MESHTASTIC_PREHOP_DROP 1
- #endif
- 
++#endif
++
 +// When enabled, uplink every seen packet copy to MQTT, including duplicates.
 +#ifndef USERPREFS_MQTT_UPLINK_ALL_SEEN
 +#define USERPREFS_MQTT_UPLINK_ALL_SEEN 1
-+#endif
-+
+ #endif
+ 
  // Use polynomial approximations for trigonometric functions to save flash.
- // Override with -D MESHTASTIC_TRIG_APPROX=0 for exact trig for special use cases e.g. close to Earth's poles.
- #ifndef MESHTASTIC_TRIG_APPROX
 diff --git a/src/mesh/FloodingRouter.cpp b/src/mesh/FloodingRouter.cpp
-index 9140dea..ffad7f9 100644
 --- a/src/mesh/FloodingRouter.cpp
 +++ b/src/mesh/FloodingRouter.cpp
-@@ -33,6 +33,9 @@ bool FloodingRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
+@@ -34,6 +34,9 @@
  
      // Handle hop_limit upgrade scenario for rebroadcasters
      if (wasUpgraded && perhapsHandleUpgradedPacket(p)) {
@@ -28,7 +26,7 @@ index 9140dea..ffad7f9 100644
          return true; // we handled it, so stop processing
      }
  
-@@ -58,6 +61,9 @@ bool FloodingRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
+@@ -60,6 +63,9 @@
              perhapsCancelDupe(p);
          }
  
@@ -39,10 +37,9 @@ index 9140dea..ffad7f9 100644
      }
  
 diff --git a/src/mesh/NextHopRouter.cpp b/src/mesh/NextHopRouter.cpp
-index 2c5ee8d..a46d624 100644
 --- a/src/mesh/NextHopRouter.cpp
 +++ b/src/mesh/NextHopRouter.cpp
-@@ -140,6 +140,9 @@ bool NextHopRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
+@@ -141,6 +141,9 @@
  
      // Handle hop_limit upgrade scenario for rebroadcasters
      if (wasUpgraded && perhapsHandleUpgradedPacket(p)) {
@@ -52,7 +49,7 @@ index 2c5ee8d..a46d624 100644
          return true; // we handled it, so stop processing
      }
  
-@@ -173,6 +176,9 @@ bool NextHopRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
+@@ -177,6 +180,9 @@
                  perhapsCancelDupe(p); // If it's a dupe, cancel relay if we were not explicitly asked to relay
              }
          }
@@ -63,22 +60,10 @@ index 2c5ee8d..a46d624 100644
      }
  
 diff --git a/src/mesh/Router.cpp b/src/mesh/Router.cpp
-index 0f5e531..88c219a 100644
 --- a/src/mesh/Router.cpp
 +++ b/src/mesh/Router.cpp
-@@ -1609,61 +1609,110 @@ void Router::dispatchReceived(meshtastic_MeshPacket *p, RxSource src)
-     // If this could be a spoofed packet, don't let the modules see it.
-     if (!skipHandle) {
-         MeshModule::callModules(*p, src);
-+#if !MESHTASTIC_EXCLUDE_MQTT
-+        publishReceivedToMqtt(p, decodedState, p_encrypted);
-+#else
-+        packetPool.release(p_encrypted);
-+#endif
-+    } else {
-+        packetPool.release(p_encrypted);
-+    }
-+}
+@@ -1729,38 +1729,8 @@
+         }
  
  #if !MESHTASTIC_EXCLUDE_MQTT
 -        if (p_encrypted == nullptr) {
@@ -109,6 +94,20 @@ index 0f5e531..88c219a 100644
 -                        // Allocation failed, log a warning and fall back to sending the original encrypted packet to MQTT
 -                        LOG_WARN("Alloc encrypted TR packet failed, send original TR to MQTT");
 -                    }
+-                }
+-                mqtt->onSend(*p_encrypted, *p, p->channel);
+-            }
+-        }
++        publishReceivedToMqtt(p, decodedState, p_encrypted);
++        p_encrypted = nullptr;
+ #endif
+     }
+ 
+@@ -1772,21 +1742,100 @@
+     packetPool.release(p_encrypted); // Release the encrypted packet (release() handles nullptr)
+ }
+ 
++#if !MESHTASTIC_EXCLUDE_MQTT
 +void Router::publishReceivedToMqtt(const meshtastic_MeshPacket *p, DecodeState decodedState, meshtastic_MeshPacket *pEncrypted)
 +{
 +    bool callerProvided = (pEncrypted != nullptr);
@@ -172,22 +171,19 @@ index 0f5e531..88c219a 100644
 +                } else {
 +                    packetPool.release(pEncrypted);
 +                    pEncrypted = pEncryptedNew;
-                 }
--                mqtt->onSend(*p_encrypted, *p, p->channel);
++                }
 +            } else {
 +                LOG_WARN("Alloc encrypted TR packet failed, send original TR to MQTT");
-             }
-         }
--#endif
++            }
++        }
 +        mqtt->onSend(*pEncrypted, *decodedPacket, decodedPacket->channel);
-     }
- 
--    packetPool.release(p_encrypted); // Release the encrypted packet (release() handles nullptr)
++    }
++
 +    packetPool.release(decodedCopy);
 +    packetPool.release(pEncrypted);
- }
++}
 +#endif
- 
++
  void Router::perhapsUplinkOpaquePki(meshtastic_MeshPacket *p)
  {
  #if !MESHTASTIC_EXCLUDE_MQTT
@@ -210,7 +206,6 @@ index 0f5e531..88c219a 100644
      p->pki_encrypted = true;
      stampRxTime(p);
 diff --git a/src/mesh/Router.h b/src/mesh/Router.h
-index 2600eb0..7338620 100644
 --- a/src/mesh/Router.h
 +++ b/src/mesh/Router.h
 @@ -11,6 +11,8 @@
@@ -222,10 +217,11 @@ index 2600eb0..7338620 100644
  inline bool isCoordinatePortnum(meshtastic_PortNum portnum)
  {
      return portnum == meshtastic_PortNum_POSITION_APP || portnum == meshtastic_PortNum_WAYPOINT_APP ||
-@@ -183,6 +185,15 @@ class Router : protected concurrency::OSThread, protected PacketHistory
+@@ -248,6 +250,15 @@
+      */
      void sendAckNak(meshtastic_Routing_Error err, NodeNum to, PacketId idFrom, ChannelIndex chIndex, uint8_t hopLimit = 0,
                      bool ackWantsAck = false, const meshtastic_MeshPacket *relaySource = nullptr);
- 
++
 +#if !MESHTASTIC_EXCLUDE_MQTT
 +    /**
 +     * Publish a received packet to MQTT using the same receive-side publish rules as handleReceived().
@@ -234,11 +230,10 @@ index 2600eb0..7338620 100644
 +    void publishReceivedToMqtt(const meshtastic_MeshPacket *p, DecodeState decodedState,
 +                               meshtastic_MeshPacket *pEncrypted = nullptr);
 +#endif
-+
+ 
    private:
      /**
-      * Called from loop()
-@@ -280,7 +291,7 @@ class Router : protected concurrency::OSThread, protected PacketHistory
+@@ -346,7 +357,7 @@
  #endif
  };
  
