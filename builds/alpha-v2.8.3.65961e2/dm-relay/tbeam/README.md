@@ -1,7 +1,7 @@
 # Custom Build: dm-relay
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-11-30 08:52:53 UTC`  
+> **Generated:** `2026-12-03 21:44:04 UTC`  
 > **Profile Summary:** DM Relay: Rebroadcasts DMs from favorited nodes as 2-hop mesh broadcasts  
 
 ---

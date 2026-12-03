@@ -1,0 +1,24 @@
+{
+  "tag": "v2.8.3.65961e2",
+  "channel": "alpha",
+  "build_type": "proximity-ota - nRF BLE Proximity OTA",
+  "variant_name": "proximity-ota-rak3312",
+  "pio_env": "proximity-ota-rak3312",
+  "is_custom_variant": true,
+  "variant_dir": "esp32s3/proximity_ota_rak3312",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "upstream_commit": "65961e2cd524f1746e855357c1991a9d3f639892",
+  "build_timestamp": "2026-12-03T21:34:57Z",
+  "output_subpath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-rak3312",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-proximity-ota-rak3312-2.8.3.65961e2.bin",
+    "firmware-proximity-ota-rak3312-2.8.3.65961e2.factory.bin",
+    "firmware-proximity-ota-rak3312-2.8.3.65961e2.mt.json"
+  ]
+}

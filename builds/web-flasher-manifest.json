@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:52:54Z",
+  "generatedAt": "2026-12-03T21:44:05Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -663,6 +663,29 @@
       "partitionScheme": "16MB"
     },
     {
+      "key": "proximity-ota-heltec-capsule-sensor-v3",
+      "platformioTarget": "proximity-ota-heltec-capsule-sensor-v3",
+      "variantName": "proximity-ota-heltec-capsule-sensor-v3",
+      "displayName": "Heltec Capsule Sensor V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 65,
+      "hwModelSlug": "HELTEC_CAPSULE_SENSOR_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "proximity-ota-heltec-capsule-sensor-v3.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec Capsule Sensor V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
       "key": "heltec-mesh-pocket-10000-inkhud",
       "platformioTarget": "heltec-mesh-pocket-10000-inkhud",
       "variantName": "heltec-mesh-pocket-10000-inkhud",
@@ -699,6 +722,98 @@
       "hasMui": false,
       "hasInkHud": true,
       "partitionScheme": ""
+    },
+    {
+      "key": "proximity-ota-heltec-v4-r8",
+      "platformioTarget": "proximity-ota-heltec-v4-r8",
+      "variantName": "proximity-ota-heltec-v4-r8",
+      "displayName": "Heltec V4 R8 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 132,
+      "hwModelSlug": "HELTEC_V4_R8",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec_v4_r8.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB",
+      "customDescription": "Heltec V4 R8 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-heltec-v4",
+      "platformioTarget": "proximity-ota-heltec-v4",
+      "variantName": "proximity-ota-heltec-v4",
+      "displayName": "Heltec V4 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 110,
+      "hwModelSlug": "HELTEC_V4",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec_v4.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB",
+      "customDescription": "Heltec V4 / V4.3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-heltec-wsl-v3",
+      "platformioTarget": "proximity-ota-heltec-wsl-v3",
+      "variantName": "proximity-ota-heltec-wsl-v3",
+      "displayName": "Heltec Wireless Stick Lite V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 44,
+      "hwModelSlug": "HELTEC_WSL_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-wsl-v3.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec Wireless Stick Lite V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-heltec-wireless-tracker-v2",
+      "platformioTarget": "proximity-ota-heltec-wireless-tracker-v2",
+      "variantName": "proximity-ota-heltec-wireless-tracker-v2",
+      "displayName": "Heltec Wireless Tracker V2 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 113,
+      "hwModelSlug": "HELTEC_WIRELESS_TRACKER_V2",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec_wireless_tracker_v2.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec Wireless Tracker V2 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
     },
     {
       "key": "tbeam",
@@ -739,6 +854,52 @@
       "hasMui": true,
       "hasInkHud": false,
       "partitionScheme": "8MB"
+    },
+    {
+      "key": "proximity-ota-rak3312",
+      "platformioTarget": "proximity-ota-rak3312",
+      "variantName": "proximity-ota-rak3312",
+      "displayName": "RAK3312 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 106,
+      "hwModelSlug": "RAK3312",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "rak_3312.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB",
+      "customDescription": "RAK3312 WisBlock ESP32-S3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-seeed-xiao-s3",
+      "platformioTarget": "proximity-ota-seeed-xiao-s3",
+      "variantName": "proximity-ota-seeed-xiao-s3",
+      "displayName": "Seeed Xiao ESP32-S3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 81,
+      "hwModelSlug": "SEEED_XIAO_S3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "seeed-xiao-s3.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Seeed XIAO ESP32-S3 + Wio-SX1262 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
     },
     {
       "key": "station-g3-waveshare-eth",
@@ -1805,6 +1966,91 @@
             "mtJson": "firmware-tlora-t3s3-v1-2.8.3.65961e2.mt.json",
             "factoryBin": "firmware-tlora-t3s3-v1-2.8.3.65961e2.factory.bin",
             "updateBin": "firmware-tlora-t3s3-v1-2.8.3.65961e2.bin"
+          }
+        ]
+      },
+      {
+        "id": "alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA",
+        "title": "2.8.3.65961e2/Proximity-OTA",
+        "version": "2.8.3.65961e2",
+        "channel": "alpha",
+        "profile": "proximity-ota - nRF BLE Proximity OTA",
+        "shortProfile": "Proximity-OTA",
+        "summary": "nRF BLE Proximity OTA (USB config only; Peripheral BLE disabled)",
+        "description": "Headless ESP32-S3 NimBLE Central node for proximity BLE DFU updates of nearby nRF52 Meshtastic nodes.\nPeripheral BLE is disabled (USB serial configuration only) and a dedicated `fwstore` partition (`@ 0x230000`) holds staged nRF52 `*-ota.zip` payloads.\n\n* **First install / switching from stock:** Use **Full Erase / Factory Install (`0x0`)** to lay down the custom `fwstore` partition table.\n* **Upgrading an existing Proximity OTA node:** Use **Update Only (`0x10000`)** to preserve `spiffs` keys/NodeDB and `fwstore` payloads.\n* **Staging utility & documentation:** [tylerpieper/meshtastic-nrf-ble-proximity-ota](https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota) (`scripts/stage-proximity-ota.py` and `.github/README.md`) \u2014 pass `--partition-size 0x5D0000` on 8 MB boards or use default `0xDD0000` on 16 MB boards.\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Add new device lilka variant by @258410 in https://github.com/meshtastic/firmware/pull/9131\n- Feat(radar): add radar minimap overlay to the Distance/Bearings frame by @egorsiniaev in https://github.com/meshtastic/firmware/pull/10224\n- Add support for InkHud on LilyGo t-Echo Plus by @flipperdolphin in https://github.com/meshtastic/firmware/pull/10564\n- Fixed pin state setup when SX126X_ANT_SW is defined by @AlexandrZloy in https://github.com/meshtastic/firmware/pull/10947\n- Extra repeats by @NomDeTom in https://github.com/meshtastic/firmware/pull/10962\n- Add MeshPager X2 support by @mverch67 in https://github.com/meshtastic/firmware/pull/11255\n- Feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring) by @jamesarich in https://github.com/meshtastic/firmware/pull/11681\n- Publish the Windows MSI to the nightly page and winget by @caveman99 in https://github.com/meshtastic/firmware/pull/11722\n- ESP32: don't strand LoRa packets across light sleep, and wake on SX128X_DIO1 by @NomDeTom in https://github.com/meshtastic/firmware/pull/11967\n- Fix Greek OLED_GR font and locale text width in BaseUI by @giannoug in https://github.com/meshtastic/firmware/pull/12000\n- Pin the RadioLib behaviour the firmware meets after a bump to master by @NomDeTom in https://github.com/meshtastic/firmware/pull/12040\n- Feat(station-g3): add software control for LNA via FEM interface by @tylerpieper in https://github.com/meshtastic/firmware/pull/12084\n- Leave TCXO powered during standby by @GUVWAF in https://github.com/meshtastic/firmware/pull/12119\n- Switch to C++20 everywhere by @vidplace7 in https://github.com/meshtastic/firmware/pull/12146\n- NRF52840: compute XEdDSA's R on the CC310; bump Crypto and nRFCrypto by @Kongduino in https://github.com/meshtastic/firmware/pull/12158\n- Meshnology W12: enable the L76K GNSS header by @klassie101 in https://github.com/meshtastic/firmware/pull/12161\n- RP2040/RP2350: stop forcing float scanf into the image by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12177\n- CLIENT_BASE: fill in broadcasts for favorited neighbors instead of canceling by @curlysasha in https://github.com/meshtastic/firmware/pull/12180\n- InkHUD: add System Info and Ext. Notification config pages by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12213\n- [hardware-support]  - Add MakerDiary Connect Kit nRF54L15 variant (LR1121 + WeAct 4.2\" E-Ink) by @sussydevil in https://github.com/meshtastic/firmware/pull/12235\n- AdminModule: trust from == 0 only when the dispatcher reports a local origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12242\n- Fix(telemetry): drop failed BME280 reads instead of reporting them by @NomDeTom in https://github.com/meshtastic/firmware/pull/12244\n- Portduino: read environment telemetry from shell commands (Sensors:) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12276\n- Set ClientNotification.type on every firmware notification by @jp-bennett in https://github.com/meshtastic/firmware/pull/12280\n- Report the BLE address in DeviceMetadata.ble_address by @jp-bennett in https://github.com/meshtastic/firmware/pull/12281\n- Implement LoRaConfig.transparent_mode (dumb LoRa modem) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12283\n- Add T-Deck Pro InkHUD support and improve touch navigation by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12285\n- NodeDB: hold environment satellites protobuf-encoded (~10 KB on nRF52) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12295\n- Meshtasticd: use a transparent-mode node as the radio by @jp-bennett in https://github.com/meshtastic/firmware/pull/12299\n- Portduino Sensors: add air quality types by @jp-bennett in https://github.com/meshtastic/firmware/pull/12305\n- AG3352 GPS update for ThinkNode M1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12306\n- Radio: optional buffered SPI transfers on nRF52 and ESP32 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12310\n- Rak3401-lr2021: document RAK13702 pin mapping by @Kongduino in https://github.com/meshtastic/firmware/pull/12321\n- Add millisecond precision to log timestamps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12323\n- GPS time: sub-second NMEA timing and PPS discipline by @jp-bennett in https://github.com/meshtastic/firmware/pull/12324\n- InkHUD: Step Counter by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12326\n- Report the nRF52 bootloader version in DeviceMetadata by @jamesarich in https://github.com/meshtastic/firmware/pull/12329\n- Radio: keep per-packet CAD logging off the radio path by @jp-bennett in https://github.com/meshtastic/firmware/pull/12333\n- Radio: turn RadioLib SPI paranoid mode off, check SetTx status by @jp-bennett in https://github.com/meshtastic/firmware/pull/12334\n- FEM LNA: add AUTO mode, chosen from the noise floor by @jp-bennett in https://github.com/meshtastic/firmware/pull/12380\n- Generate the sensitive-field registry from field_metadata by @vidplace7 in https://github.com/meshtastic/firmware/pull/12382\n- InkHUD: CardKB support and L1 E-Ink fixes by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12392\n- Add Heltec Mesh Pocket V2 variant (bring-up) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12398\n- CLIENT_BASE: relay a favorite's directly heard packets early by @curlysasha in https://github.com/meshtastic/firmware/pull/12401\n- Tak geochats by @jp-bennett in https://github.com/meshtastic/firmware/pull/12411\n- ESP32: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12412\n- Portduino: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12413\n- Portduino: optional web server port without TLS by @jamesarich in https://github.com/meshtastic/firmware/pull/12414\n- Serial module: run on meshtasticd over a host tty by @jamesarich in https://github.com/meshtastic/firmware/pull/12432\n- Add Meshnology W15 firmware support by @thebentern in https://github.com/meshtastic/firmware/pull/12460\n- Use std::erase / std::erase_if for container erasure by @vidplace7 in https://github.com/meshtastic/firmware/pull/12466\n- Add MAX31865 (RAK12022 PT100) environment sensor by @Kongduino in https://github.com/meshtastic/firmware/pull/12467\n- LR2021: run on DC-DC through RadioLib's public regulator API by @jp-bennett in https://github.com/meshtastic/firmware/pull/12476\n- Portduino: add Lora.IgnoreRelayNodes to drop frames by relay byte by @NomDeTom in https://github.com/meshtastic/firmware/pull/12483\n- Add M5Stack SolarNode variant by @caveman99 in https://github.com/meshtastic/firmware/pull/12487\n- Relay a received packet with the ciphertext it arrived with by @jp-bennett in https://github.com/meshtastic/firmware/pull/12492\n- T-Deck Pro: one build for V1.0 and V1.1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12494\n- ThinkNode M6: AG3352 GNSS firmware support by @mverch67 in https://github.com/meshtastic/firmware/pull/12501\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Stop logging cryptographic material and credentials by @Patrickschell609 in https://github.com/meshtastic/firmware/pull/10065\n- Remove errant variablereassignment in chatter2 keyboard by @vidplace7 in https://github.com/meshtastic/firmware/pull/11324\n- Fix(CannedMessage): keep listening after a relay ACK by @h3lix1 in https://github.com/meshtastic/firmware/pull/11479\n- Fix(traffic-management): NodeInfo direct responses behind a build flag, routers answer one hop out by @NomDeTom in https://github.com/meshtastic/firmware/pull/11769\n- Fix(power): apply adc_multiplier_override to the cached battery voltage by @lexfrei in https://github.com/meshtastic/firmware/pull/11910\n- Fix(tlora-pager): release the GNSS module from reset by @starlessoblivion in https://github.com/meshtastic/firmware/pull/11929\n- NRF52: run the post-link guards on every build and before upload by @NomDeTom in https://github.com/meshtastic/firmware/pull/11955\n- Fix(t-echo): stop the capacitive touch pad waking the node from System OFF by @terojaakko-sw in https://github.com/meshtastic/firmware/pull/11963\n- Sort release notes by the required PR label by @jamesarich in https://github.com/meshtastic/firmware/pull/11998\n- Send TAK tracker speed in cm/s instead of km/h by @jamesarich in https://github.com/meshtastic/firmware/pull/12012\n- Pin the CAD commands and LR20x0Interface's busy check against a\u2026 by @NomDeTom in https://github.com/meshtastic/firmware/pull/12036\n- Treat a fresh phone-provided position as a valid local GPS position by @Noworries23 in https://github.com/meshtastic/firmware/pull/12041\n- Fix(eth): bound the API keep-alive session so it cannot starve the main loop by @cvaldess in https://github.com/meshtastic/firmware/pull/12047\n- Fix(nrf54): keep the watchdog counting while the CPU sleeps by @cvaldess in https://github.com/meshtastic/firmware/pull/12049\n- Fix(nrf54l15dk): link the INA3221 and SHTxx drivers by @cvaldess in https://github.com/meshtastic/firmware/pull/12050\n- Fix(eth): bound EthernetClient::flush() so a dead peer cannot hang the node by @cvaldess in https://github.com/meshtastic/firmware/pull/12055\n- Fix(radio): don't read the empty channel table when clamping at boot by @NomDeTom in https://github.com/meshtastic/firmware/pull/12082\n- Fix(nrf54l15dk): declare the E22-900M30S so TX power accounts for its PA by @cvaldess in https://github.com/meshtastic/firmware/pull/12124\n- Stamp the implicit ack with the transport the own copy was heard on by @jamesarich in https://github.com/meshtastic/firmware/pull/12132\n- SX126x: compile the driver once instead of once per chip type by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12178\n- Reject serial module pins that belong to the LoRa radio by @NomDeTom in https://github.com/meshtastic/firmware/pull/12195\n- Fix(power): honor led_heartbeat_disabled during ESP32 light sleep by @t-miura in https://github.com/meshtastic/firmware/pull/12207\n- Fix(t-echo-lite): swap GPS TX/RX pin definitions by @Joaquincuevas in https://github.com/meshtastic/firmware/pull/12212\n- Get nucleo_wl55jc building again by @jp-bennett in https://github.com/meshtastic/firmware/pull/12215\n- Answer refused requests and rate-limited phone sends with a NAK by @jamesarich in https://github.com/meshtastic/firmware/pull/12225\n- Enable button_gpio on variants without a fixed BUTTON_PIN by @LN4CY in https://github.com/meshtastic/firmware/pull/12230\n- Make MESHTASTIC_EXCLUDE_I2C build (CardKB, motion, MAX17048, SPI screens) by @obabin in https://github.com/meshtastic/firmware/pull/12231\n- Send device telemetry early on power-saving SENSOR nodes by @PizzaCaviar in https://github.com/meshtastic/firmware/pull/12236\n- Fix ThinkNode M6 Low-Battery Recovery by @mverch67 in https://github.com/meshtastic/firmware/pull/12241\n- Fix position seq_number being reset on each GPS update by @dg0tm in https://github.com/meshtastic/firmware/pull/12250\n- Fix(xmodem): abandon an interrupted receive when a new transfer starts by @Kongduino in https://github.com/meshtastic/firmware/pull/12254\n- Fix(cannedmessages): count the characters left against the editor's limit by @Kongduino in https://github.com/meshtastic/firmware/pull/12271\n- MeshBeacon: wait out the remaining interval after a reboot by @jamesarich in https://github.com/meshtastic/firmware/pull/12274\n- Fix(test): tune the modelled LR2021 before the interface suite sets its SF by @jp-bennett in https://github.com/meshtastic/firmware/pull/12284\n- Fix the t-impulse touch button by @jp-bennett in https://github.com/meshtastic/firmware/pull/12286\n- Unify input debug logging under INPUT_DEBUG by @jp-bennett in https://github.com/meshtastic/firmware/pull/12287\n- Fix(eink): show the on-screen keyboard at once and refresh it fast by @Kongduino in https://github.com/meshtastic/firmware/pull/12288\n- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293\n- NRF52, RP2xx0: readable assert resets (drain USB console, log context) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12294\n- Gate release uploads on manual runs, not the default branch by @jp-bennett in https://github.com/meshtastic/firmware/pull/12296\n- Fix(nrf52): leave Bluefruit alone after Bluefruit.begin() failed by @cvaldess in https://github.com/meshtastic/firmware/pull/12304\n- Fix(portduino): honour Display/Touchscreen spidev bus and device by @NomDeTom in https://github.com/meshtastic/firmware/pull/12308\n- Improve Seeed Solar Node low-battery protection by @thebentern in https://github.com/meshtastic/firmware/pull/12316\n- Fix(telemetry): wake SHTC3 before SHTXX init by @szastan in https://github.com/meshtastic/firmware/pull/12328\n- ThinkNode M9: update the LR1110 transceiver firmware to 4.2 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12331\n- ThinkNode M5 to show battery full at 4.20V by @mverch67 in https://github.com/meshtastic/firmware/pull/12332\n- Radio: round 18-19 dBm down to 17 on SX127x PA_BOOST by @Kongduino in https://github.com/meshtastic/firmware/pull/12336\n- DMShell: make it opt-in by @jp-bennett in https://github.com/meshtastic/firmware/pull/12337\n- Add meshtasticd preset for CardputerZero with Cap LoRa-1262 by @thebentern in https://github.com/meshtastic/firmware/pull/12341\n- Fix INA219 detection and channel-1 power telemetry by @h3lix1 in https://github.com/meshtastic/firmware/pull/12342\n- NodeDB: clamp the LoRa config after the channels are loaded by @Kongduino in https://github.com/meshtastic/firmware/pull/12344\n- MenuHandler: handle the GPS menus when GPS is excluded by @Kongduino in https://github.com/meshtastic/firmware/pull/12345\n- MenuHandler: handle ThemeMenu without TFT coloring by @Kongduino in https://github.com/meshtastic/firmware/pull/12346\n- GPS: match every identity a cached probe model can answer to by @jp-bennett in https://github.com/meshtastic/firmware/pull/12352\n- Close BaseUI menus on BACK as well as CANCEL by @jamesarich in https://github.com/meshtastic/firmware/pull/12358\n- Retry a dependency install that times out by @jp-bennett in https://github.com/meshtastic/firmware/pull/12360\n- Keep the main loop awake while the user button is pressed (fixes missed presses on battery) by @andgju in https://github.com/meshtastic/firmware/pull/12362\n- Fix(esp32): keep the HybridCompile pass out of the variant directory by @jp-bennett in https://github.com/meshtastic/firmware/pull/12366\n- LR11x0: recover an interrupted transceiver firmware update from the bootloader by @h3lix1 in https://github.com/meshtastic/firmware/pull/12367\n- Fix(telemetry): omit RadSens radiation on failed I2C read by @gztproject in https://github.com/meshtastic/firmware/pull/12370\n- Evaluate DST from the local wall clock in getTZOffset() by @dzienisz in https://github.com/meshtastic/firmware/pull/12372\n- Retry an ESP32 build whose ESP-IDF component fetch fails by @jp-bennett in https://github.com/meshtastic/firmware/pull/12375\n- Fix(nrf52): guard the console drain where there is no TinyUSB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12376\n- S&F: preserve XEdDSA signed verdict when replaying to the local phone by @Kongduino in https://github.com/meshtastic/firmware/pull/12400\n- BLE: generate a fresh pairing passkey for every pairing (security hardening) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12409\n- ThinkNode M1: find the AG3352 UART and park it before the probe by @Kongduino in https://github.com/meshtastic/firmware/pull/12418\n- Thinknode M5: fix GPS version detection + device switch off at 3.3V by @mverch67 in https://github.com/meshtastic/firmware/pull/12424\n- Fix(radio): tune the slot resolveFrequencySlot() names by @NomDeTom in https://github.com/meshtastic/firmware/pull/12427\n- Match message wrap width to where lines are drawn by @mntszk in https://github.com/meshtastic/firmware/pull/12428\n- Fix(router): only clamp ROUTER_LATE and CLIENT_BASE on LoRa duplicates by @tylerpieper in https://github.com/meshtastic/firmware/pull/12430\n- Keep altitude presence in position broadcasts by @jamesarich in https://github.com/meshtastic/firmware/pull/12434\n- Fix(radio): stop sliding future tx_after on RX/TX interrupts and allow timer shortening by @tylerpieper in https://github.com/meshtastic/firmware/pull/12436\n- Fix(mesh): evict most-overdue late packets first and defer retries while in txQueue by @tylerpieper in https://github.com/meshtastic/firmware/pull/12437\n- Remove or fix native tests that cannot meaningfully fail by @jp-bennett in https://github.com/meshtastic/firmware/pull/12449\n- Run Docker native tests through run-tests.sh for a graded verdict by @jamesarich in https://github.com/meshtastic/firmware/pull/12450\n- Make vacuous and removed test cases call the real code by @NomDeTom in https://github.com/meshtastic/firmware/pull/12454\n- Fix deprecated volatile operations for C++20 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12465\n- Heltec V4 TFT: cap the MUI node list at 128 by @MicroNateId in https://github.com/meshtastic/firmware/pull/12468\n- Fix(L2): control GNSS rail through PCA9535 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12474\n- Remove the alterReceived module hooks by @jp-bennett in https://github.com/meshtastic/firmware/pull/12478\n- Never derive a reserved node number from the PKI key by @jp-bennett in https://github.com/meshtastic/firmware/pull/12479\n- Fix Wio Tracker L1 QSPI flash pin numbers by @mntszk in https://github.com/meshtastic/firmware/pull/12484\n- Touch: time presses and releases in the interrupt (TOUCH_INT_LEVEL) by @Kongduino in https://github.com/meshtastic/firmware/pull/12486\n- Fix(nodedb): persist changes to the last-heard LoRa slot by @thebentern in https://github.com/meshtastic/firmware/pull/12489\n- Fix(nodedb): record the RF hear for packets the router does not deliver by @jamesarich in https://github.com/meshtastic/firmware/pull/12490\n- LR2021: set the regulator from STBY_RC by @caveman99 in https://github.com/meshtastic/firmware/pull/12493\n- Record the NimBLE connection handle on connect by @kernel-oops in https://github.com/meshtastic/firmware/pull/12496\n- I2C scan: recognise a DS248X by its RST bit, not 0x16 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12497\n- ESP32: clear stale GPIO interrupts at boot by @jp-bennett in https://github.com/meshtastic/firmware/pull/12508\n- Text input: clear the color regions of the frame underneath by @Kongduino in https://github.com/meshtastic/firmware/pull/12509\n- TFT: turn the screen with the device, from the accelerometer by @Kongduino in https://github.com/meshtastic/firmware/pull/12510\n- Fix(router): keep a favorite router's free hop when a far node shares its relay byte by @jp-bennett in https://github.com/meshtastic/firmware/pull/12514\n- TransmitHistory: keep send age across deep sleep without a clock by @oscgonfer in https://github.com/meshtastic/firmware/pull/12517\n- Fix(inkhud): remove deprecated REPEATER role from menu by @jtoledo3970 in https://github.com/meshtastic/firmware/pull/12521\n- Fix the feather_diy and seeed_wio_tracker_L2-tft builds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12523\n- Detect an ADS1X15 after a warm reboot by @oscgonfer in https://github.com/meshtastic/firmware/pull/12548\n\n## \u2699\ufe0f Dependencies\n\n- Update LovyanGFX to v1.2.35 by @app/renovate in https://github.com/meshtastic/firmware/pull/11854\n- Update meshtastic/device-ui digest to 6ad0e2e by @app/renovate in https://github.com/meshtastic/firmware/pull/12058\n- T-Deck: Enable gesture recognition (MUI map) by @mverch67 in https://github.com/meshtastic/firmware/pull/12224\n- MUI: adapt to device-ui storage (FATFS) and SD bus classes for SD card by @mverch67 in https://github.com/meshtastic/firmware/pull/12249\n- Pin RadioLib at the #1895 merge (5878f990) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12277\n- Update nanopb to v0.4.9.3 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12383\n- Update node to v26 by @app/renovate in https://github.com/meshtastic/firmware/pull/12386\n- Update meshtastic/device-ui digest to fb3c069 by @app/renovate in https://github.com/meshtastic/firmware/pull/12445\n- Update Adafruit INA260 to v1.5.4 by @app/renovate in https://github.com/meshtastic/firmware/pull/12453\n- STM32: Update GCC to v14 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12464\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.3.65961e2",
+        "targets": [
+          {
+            "board": "proximity-ota-heltec-capsule-sensor-v3",
+            "variantName": "proximity-ota-heltec-capsule-sensor-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-capsule-sensor-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-capsule-sensor-v3",
+            "mtJson": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-v4",
+            "variantName": "proximity-ota-heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-v4",
+            "mtJson": "firmware-proximity-ota-heltec-v4-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-v4-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-v4-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-v4-r8",
+            "variantName": "proximity-ota-heltec-v4-r8",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-v4-r8",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-v4-r8",
+            "mtJson": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-wireless-tracker-v2",
+            "variantName": "proximity-ota-heltec-wireless-tracker-v2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-wireless-tracker-v2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-wireless-tracker-v2",
+            "mtJson": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-wsl-v3",
+            "variantName": "proximity-ota-heltec-wsl-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-wsl-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-wsl-v3",
+            "mtJson": "firmware-proximity-ota-heltec-wsl-v3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-wsl-v3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-wsl-v3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-rak3312",
+            "variantName": "proximity-ota-rak3312",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-rak3312",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-rak3312",
+            "mtJson": "firmware-proximity-ota-rak3312-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-rak3312-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-rak3312-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-seeed-xiao-s3",
+            "variantName": "proximity-ota-seeed-xiao-s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-seeed-xiao-s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-seeed-xiao-s3",
+            "mtJson": "firmware-proximity-ota-seeed-xiao-s3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-seeed-xiao-s3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-seeed-xiao-s3-2.8.3.65961e2.bin"
           }
         ]
       },

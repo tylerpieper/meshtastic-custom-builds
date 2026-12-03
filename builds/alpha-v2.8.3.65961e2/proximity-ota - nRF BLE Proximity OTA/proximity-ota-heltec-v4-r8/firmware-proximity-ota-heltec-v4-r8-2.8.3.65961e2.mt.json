@@ -1,0 +1,85 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1796256000,
+  "platformioTarget": "proximity-ota-heltec-v4-r8",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.elf",
+      "md5": "92e401e351da1a0e8acf52e6753e362a",
+      "bytes": 26794668
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.bin",
+      "md5": "075edfed1d50204bf57ef41e19d4ee47",
+      "bytes": 1020176,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-v4-r8-2.8.3.65961e2.factory.bin",
+      "md5": "64ddd644ecceea28fcf48d9cb28bf272",
+      "bytes": 1085712
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 59468,
+  "flash_bytes": 1020247,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "phy_init",
+      "type": "data",
+      "subtype": "phy",
+      "offset": "0x00E000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "factory",
+      "type": "app",
+      "subtype": "factory",
+      "offset": "0x010000",
+      "size": "0x200000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x210000",
+      "size": "0x020000",
+      "flags": ""
+    },
+    {
+      "name": "fwstore",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x230000",
+      "size": "0xDD0000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 132,
+  "hwModelSlug": "HELTEC_V4_R8",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec V4 R8 nRF BLE Proximity OTA",
+  "supportLevel": 3,
+  "images": [
+    "heltec_v4_r8.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}
