@@ -1,7 +1,7 @@
 # Custom Build: games - Chirpy Only
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-12-03 21:44:04 UTC`  
+> **Generated:** `2026-12-03 21:55:34 UTC`  
 > **Profile Summary:** BaseUI Chirpy Runner (Single-Button / Jump-Only Arcade Game)  
 
 ---

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:44:05Z",
+  "generatedAt": "2026-12-03T21:55:35Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -722,6 +722,30 @@
       "hasMui": false,
       "hasInkHud": true,
       "partitionScheme": ""
+    },
+    {
+      "key": "proximity-ota-heltec-v3",
+      "platformioTarget": "proximity-ota-heltec-v3",
+      "variantName": "proximity-ota-heltec-v3",
+      "displayName": "Heltec V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 43,
+      "hwModelSlug": "HELTEC_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-v3.svg",
+        "heltec-v3-case.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
     },
     {
       "key": "proximity-ota-heltec-v4-r8",
@@ -1991,6 +2015,16 @@
             "mtJson": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.mt.json",
             "factoryBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.factory.bin",
             "updateBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-v3",
+            "variantName": "proximity-ota-heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-v3",
+            "mtJson": "firmware-proximity-ota-heltec-v3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-v3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-v3-2.8.3.65961e2.bin"
           },
           {
             "board": "proximity-ota-heltec-v4",
