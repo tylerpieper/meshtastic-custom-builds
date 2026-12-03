@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - 'build-config.yaml'
+      - 'modules/**'
       - 'variants/**'
       - 'patches/**'
       - 'scripts/**'
@@ -113,6 +114,20 @@ jobs:
             cp -rf "overlay/variants/${{ matrix.variant_dir }}/." "firmware/variants/${{ matrix.variant_dir }}/"
             rm -f "firmware/variants/${{ matrix.variant_dir }}/.gitkeep" || true
           fi
+
+      - name: Copy optional modules
+        if: matrix.optional_modules != ''
+        run: |
+          for mod in ${{ matrix.optional_modules }}; do
+            if [ -d "overlay/modules/optional/${mod}" ]; then
+              echo "Copying optional module ${mod} into firmware/src/modules/optional/${mod}..."
+              mkdir -p "firmware/src/modules/optional/${mod}"
+              cp -rf "overlay/modules/optional/${mod}/." "firmware/src/modules/optional/${mod}/"
+            else
+              echo "ERROR: Optional module overlay/modules/optional/${mod} not found!"
+              exit 1
+            fi
+          done
 
       - name: Apply upstream pull requests
         if: matrix.upstream_prs != ''
@@ -232,10 +247,37 @@ jobs:
             done
           fi
 
-          # Download Unified OTA binary for ESP32 boards and update firmware-*.mt.json
-          python3 -c "
+          # Optionally strip LittleFS / SPIFFS images and enforce 2.0 MB factory budget
+          if [ "${{ matrix.skip_littlefs }}" = "true" ]; then
+            echo "skip_littlefs is enabled: removing littlefs/spiffs images and validating factory partition size..."
+            rm -f artifact_output/littlefs*.bin artifact_output/spiffs*.bin
+            python3 -c "
+          import glob, os, sys
+          app_bins = [p for p in glob.glob('artifact_output/firmware-*.bin') if not p.endswith('.factory.bin')]
+          factory_bins = glob.glob('artifact_output/firmware-*.factory.bin')
+          if not app_bins or not factory_bins:
+              print(f'ERROR: Missing expected .bin or .factory.bin artifacts: app={app_bins}, factory={factory_bins}')
+              sys.exit(1)
+          for p in app_bins:
+              sz = os.path.getsize(p)
+              print(f'{p}: {sz} bytes')
+              if sz >= 2097152:
+                  print(f'ERROR: App binary {p} ({sz} bytes) exceeds 2.0 MB factory partition (2097152 bytes)!')
+                  sys.exit(1)
+          for p in factory_bins:
+              sz = os.path.getsize(p)
+              print(f'{p}: {sz} bytes')
+              if sz >= 2097152:
+                  print(f'ERROR: Factory binary {p} ({sz} bytes) exceeds 2.0 MB limit!')
+                  sys.exit(1)
+          "
+          fi
+
+          # Download Unified OTA binary for ESP32 boards (with app1/ota_1 partition) and update firmware-*.mt.json
+          SKIP_LITTLEFS="${{ matrix.skip_littlefs }}" python3 -c "
           import json, os, urllib.request, hashlib
 
+          skip_littlefs = os.environ.get('SKIP_LITTLEFS', '').lower() == 'true'
           manifest_files = [f for f in os.listdir('artifact_output') if f.startswith('firmware-') and f.endswith('.mt.json')]
           for mf_name in manifest_files:
               mf_path = os.path.join('artifact_output', mf_name)
@@ -243,19 +285,42 @@ jobs:
                   with open(mf_path, 'r', encoding='utf-8') as f:
                       manifest = json.load(f)
 
+                  changed = False
+                  if skip_littlefs:
+                      orig_files = manifest.get('files', [])
+                      filtered_files = [
+                          entry for entry in orig_files
+                          if entry.get('part_name') != 'spiffs'
+                          and not str(entry.get('name', '')).startswith(('littlefs', 'spiffs'))
+                      ]
+                      if len(filtered_files) != len(orig_files):
+                          manifest['files'] = filtered_files
+                          changed = True
+                          print(f'Stripped littlefs/spiffs entries from {mf_name}')
+
+                  parts = manifest.get('part') or []
+                  has_app1 = (not parts) or any(
+                      str(p.get('subtype', '')).lower() in ('app1', 'ota_1')
+                      or str(p.get('name', '')).lower() in ('app1', 'ota_1')
+                      for p in parts
+                  )
+
                   mcu = (manifest.get('mcu') or '').lower()
                   ota_filename = None
                   ota_url = None
 
-                  if 'esp32s3' in mcu or 'esp32-s3' in mcu:
-                      ota_filename = 'mt-esp32s3-ota.bin'
-                      ota_url = 'https://github.com/meshtastic/esp32-unified-ota/releases/latest/download/mt-esp32s3-ota.bin'
-                  elif 'esp32c3' in mcu or 'esp32-c3' in mcu or 'esp32c6' in mcu or 'esp32-c6' in mcu:
-                      ota_filename = 'bleota-c3.bin'
-                      ota_url = 'https://github.com/meshtastic/firmware-ota/releases/latest/download/firmware-c3.bin'
-                  elif 'esp32' in mcu:
-                      ota_filename = 'mt-esp32-ota.bin'
-                      ota_url = 'https://github.com/meshtastic/esp32-unified-ota/releases/latest/download/mt-esp32-ota.bin'
+                  if has_app1:
+                      if 'esp32s3' in mcu or 'esp32-s3' in mcu:
+                          ota_filename = 'mt-esp32s3-ota.bin'
+                          ota_url = 'https://github.com/meshtastic/esp32-unified-ota/releases/latest/download/mt-esp32s3-ota.bin'
+                      elif 'esp32c3' in mcu or 'esp32-c3' in mcu or 'esp32c6' in mcu or 'esp32-c6' in mcu:
+                          ota_filename = 'bleota-c3.bin'
+                          ota_url = 'https://github.com/meshtastic/firmware-ota/releases/latest/download/firmware-c3.bin'
+                      elif 'esp32' in mcu:
+                          ota_filename = 'mt-esp32-ota.bin'
+                          ota_url = 'https://github.com/meshtastic/esp32-unified-ota/releases/latest/download/mt-esp32-ota.bin'
+                  else:
+                      print(f'Skipping Unified OTA app1 injection for {mf_name} (factory-only partition table)')
 
                   if ota_filename and ota_url:
                       ota_dst = os.path.join('artifact_output', ota_filename)
@@ -281,9 +346,12 @@ jobs:
                               'bytes': ota_bytes,
                               'part_name': 'app1'
                           })
-                          with open(mf_path, 'w', encoding='utf-8') as f:
-                              json.dump(manifest, f, indent=2)
+                          changed = True
                           print(f'Updated {mf_name} with {ota_filename} (part_name: app1)')
+
+                  if changed:
+                      with open(mf_path, 'w', encoding='utf-8') as f:
+                          json.dump(manifest, f, indent=2)
               except Exception as exc:
                   print(f'Warning: OTA processing failed for {mf_name}: {exc}')
           "

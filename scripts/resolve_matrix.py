@@ -300,6 +300,7 @@ def resolve_plan(
                 safe_variant = re.sub(r'[^a-zA-Z0-9_\-\.]', '_', cv["name"])
                 artifact_name = f"build-{channel}-{tag}-vanilla-{safe_variant}"
                 cv_patches = " ".join(str(p).strip() for p in cv.get("local_patches", []) if str(p).strip())
+                cv_mods = " ".join(str(m).strip() for m in cv.get("optional_modules", []) if str(m).strip())
                 item = {
                     "tag": tag,
                     "channel": channel,
@@ -310,6 +311,8 @@ def resolve_plan(
                     "variant_dir": cv.get("variant_dir", cv["name"]),
                     "upstream_prs": "",
                     "local_patches": cv_patches,
+                    "optional_modules": cv_mods,
+                    "skip_littlefs": bool(cv.get("skip_littlefs", False)),
                     "build_flags": "",
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
@@ -337,6 +340,8 @@ def resolve_plan(
                     "variant_dir": "",
                     "upstream_prs": "",
                     "local_patches": "",
+                    "optional_modules": "",
+                    "skip_littlefs": False,
                     "build_flags": "",
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
@@ -414,6 +419,10 @@ def resolve_plan(
                 var_patches = [str(p).strip() for p in var.get("local_patches", []) if str(p).strip()]
                 all_patches = [str(p).strip() for p in profile.get("local_patches", []) if str(p).strip()] + var_patches
                 combined_patches = " ".join(dict.fromkeys(all_patches))
+                var_mods = [str(m).strip() for m in var.get("optional_modules", []) if str(m).strip()]
+                all_mods = [str(m).strip() for m in profile.get("optional_modules", []) if str(m).strip()] + var_mods
+                combined_mods = " ".join(dict.fromkeys(all_mods))
+                skip_littlefs = bool(profile.get("skip_littlefs", False) or var.get("skip_littlefs", False))
                 item = {
                     "tag": tag,
                     "channel": channel,
@@ -424,6 +433,8 @@ def resolve_plan(
                     "variant_dir": var.get("variant_dir", var["name"]) if is_custom else "",
                     "upstream_prs": prs,
                     "local_patches": combined_patches,
+                    "optional_modules": combined_mods,
+                    "skip_littlefs": skip_littlefs,
                     "build_flags": build_flags,
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,

@@ -69,6 +69,71 @@ variants:
       local_patches:
         - "gps-enable-zero.patch"
 
+    # Meshtastic nRF BLE Proximity OTA (https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota)
+    - name: "proximity-ota-heltec-v4"
+      variant_dir: "esp32s3/proximity_ota_heltec_v4"
+      pio_env: "proximity-ota-heltec-v4"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec V4 / V4.3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-heltec-v4-r8"
+      variant_dir: "esp32s3/proximity_ota_heltec_v4_r8"
+      pio_env: "proximity-ota-heltec-v4-r8"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec V4 R8 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-rak3312"
+      variant_dir: "esp32s3/proximity_ota_rak3312"
+      pio_env: "proximity-ota-rak3312"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "RAK3312 WisBlock ESP32-S3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-seeed-xiao-s3"
+      variant_dir: "esp32s3/proximity_ota_seeed_xiao_s3"
+      pio_env: "proximity-ota-seeed-xiao-s3"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Seeed XIAO ESP32-S3 + Wio-SX1262 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-heltec-wsl-v3"
+      variant_dir: "esp32s3/proximity_ota_heltec_wsl_v3"
+      pio_env: "proximity-ota-heltec-wsl-v3"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec Wireless Stick Lite V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-heltec-v3"
+      variant_dir: "esp32s3/proximity_ota_heltec_v3"
+      pio_env: "proximity-ota-heltec-v3"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-heltec-capsule-sensor-v3"
+      variant_dir: "esp32s3/proximity_ota_heltec_capsule_sensor_v3"
+      pio_env: "proximity-ota-heltec-capsule-sensor-v3"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec Capsule Sensor V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
+    - name: "proximity-ota-heltec-wireless-tracker-v2"
+      variant_dir: "esp32s3/proximity_ota_heltec_wireless_tracker_v2"
+      pio_env: "proximity-ota-heltec-wireless-tracker-v2"
+      build_vanilla: false
+      min_version: "2.8.3"
+      description: "Heltec Wireless Tracker V2 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
+      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+
   # --------------------------------------------------------------------------
   # B. Upstream PlatformIO Environments
   # --------------------------------------------------------------------------
@@ -392,6 +457,14 @@ custom_profiles:
       - "station-g3-waveshare-eth"
       - "heltec-mesh-pocket-5000-inkhud"
       - "heltec-mesh-pocket-10000-inkhud"
+      - "proximity-ota-heltec-v4"
+      - "proximity-ota-heltec-v4-r8"
+      - "proximity-ota-rak3312"
+      - "proximity-ota-seeed-xiao-s3"
+      - "proximity-ota-heltec-wsl-v3"
+      - "proximity-ota-heltec-v3"
+      - "proximity-ota-heltec-capsule-sensor-v3"
+      - "proximity-ota-heltec-wireless-tracker-v2"
 
   - profile_name: "inkhud - Tucson Map"
     short_name: "InkHUD-Tucson"
@@ -409,3 +482,31 @@ custom_profiles:
     target_variants:
       - "heltec-mesh-pocket-10000-inkhud"
       - "heltec-mesh-pocket-5000-inkhud"
+
+  - profile_name: "proximity-ota - nRF BLE Proximity OTA"
+    short_name: "Proximity-OTA"
+    enabled: true
+    min_version: "2.8.3"
+    summary: "nRF BLE Proximity OTA (USB config only; Peripheral BLE disabled)"
+    description: |
+      Headless ESP32-S3 NimBLE Central node for proximity BLE DFU updates of nearby nRF52 Meshtastic nodes.
+      Peripheral BLE is disabled (USB serial configuration only) and a dedicated `fwstore` partition (`@ 0x230000`) holds staged nRF52 `*-ota.zip` payloads.
+
+      * **First install / switching from stock:** Use **Full Erase / Factory Install (`0x0`)** to lay down the custom `fwstore` partition table.
+      * **Upgrading an existing Proximity OTA node:** Use **Update Only (`0x10000`)** to preserve `spiffs` keys/NodeDB and `fwstore` payloads.
+      * **Staging utility & documentation:** [tylerpieper/meshtastic-nrf-ble-proximity-ota](https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota) (`scripts/stage-proximity-ota.py` and `.github/README.md`) — pass `--partition-size 0x5D0000` on 8 MB boards or use default `0xDD0000` on 16 MB boards.
+    upstream_prs: []
+    local_patches: []
+    optional_modules:
+      - "ProximityOta"
+    skip_littlefs: true
+    build_flags: ""
+    target_variants:
+      - "proximity-ota-heltec-v4"
+      - "proximity-ota-heltec-v4-r8"
+      - "proximity-ota-rak3312"
+      - "proximity-ota-seeed-xiao-s3"
+      - "proximity-ota-heltec-wsl-v3"
+      - "proximity-ota-heltec-v3"
+      - "proximity-ota-heltec-capsule-sensor-v3"
+      - "proximity-ota-heltec-wireless-tracker-v2"
