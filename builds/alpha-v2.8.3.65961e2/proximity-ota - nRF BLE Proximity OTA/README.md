@@ -1,7 +1,7 @@
 # Custom Build: proximity-ota - nRF BLE Proximity OTA
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-12-22 04:13:47 UTC`  
+> **Generated:** `2026-12-22 06:29:10 UTC`  
 > **Profile Summary:** nRF BLE Proximity OTA (USB config only; Peripheral BLE disabled)  
 
 ---

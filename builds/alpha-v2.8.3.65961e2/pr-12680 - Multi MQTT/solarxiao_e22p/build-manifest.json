@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.3.65961e2",
+  "channel": "alpha",
+  "build_type": "pr-12680 - Multi MQTT",
+  "variant_name": "solarxiao_e22p",
+  "pio_env": "solarxiao_e22p",
+  "is_custom_variant": true,
+  "variant_dir": "nrf52840/solarxiao_e22p",
+  "upstream_prs": "12680",
+  "local_patches": "gps-enable-zero.patch",
+  "build_flags": "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1",
+  "upstream_commit": "65961e2cd524f1746e855357c1991a9d3f639892",
+  "build_timestamp": "2026-12-22T04:21:43Z",
+  "output_subpath": "builds/alpha-v2.8.3.65961e2/pr-12680 - Multi MQTT/solarxiao_e22p",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-seeed_xiao_nrf52840_kit-v2.8.3.65961e2-ota.zip",
+    "firmware-solarxiao_e22p-2.8.3.65961e2-ota.zip",
+    "firmware-solarxiao_e22p-2.8.3.65961e2.hex",
+    "firmware-solarxiao_e22p-2.8.3.65961e2.mt.json",
+    "firmware-solarxiao_e22p-2.8.3.65961e2.uf2"
+  ]
+}

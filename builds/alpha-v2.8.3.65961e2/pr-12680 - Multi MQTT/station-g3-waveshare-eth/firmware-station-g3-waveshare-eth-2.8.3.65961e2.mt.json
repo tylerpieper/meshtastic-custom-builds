@@ -1,0 +1,105 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1797897600,
+  "platformioTarget": "station-g3-waveshare-eth",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.elf",
+      "md5": "31f111faf08d66ef425c30972ee2ec39",
+      "bytes": 49260792
+    },
+    {
+      "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.bin",
+      "md5": "eab6443ce9209cd56cc9b6163ffc81ce",
+      "bytes": 2396672,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.factory.bin",
+      "md5": "0cdec0eb18460526de1f19c791d1d31a",
+      "bytes": 2462208
+    },
+    {
+      "name": "littlefs-station-g3-waveshare-eth-2.8.3.65961e2.bin",
+      "md5": "59ae19d6e64d40bbe8edc4850364c0a4",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "1748b825da2e2393c0611374aeaca236",
+      "bytes": 476928,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100128,
+  "flash_bytes": 2421499,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 134,
+  "hwModelSlug": "STATION_G3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Station G3 (Waveshare ESP32-S3-ETH)",
+  "supportLevel": 3,
+  "images": [
+    "station-g3.svg"
+  ],
+  "tags": [
+    "B&Q"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}

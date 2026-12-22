@@ -1,7 +1,7 @@
 # Custom Build: dm-relay
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-12-22 04:13:46 UTC`  
+> **Generated:** `2026-12-22 06:29:10 UTC`  
 > **Profile Summary:** DM Relay: Rebroadcasts DMs from favorited nodes as 2-hop mesh broadcasts  
 
 ---
@@ -41,7 +41,9 @@ DM Relay: Rebroadcasts DMs from favorited nodes as 2-hop mesh broadcasts
 | [`rak4631/`](rak4631/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-rak4631-2.8.3.65961e2-ota.zip`, `firmware-rak4631-2.8.3.65961e2.hex`, `firmware-rak4631-2.8.3.65961e2.uf2` |
 | [`seeed-p1-pro/`](seeed-p1-pro/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_solar_node-2.8.3.65961e2-ota.zip`, `firmware-seeed_solar_node-2.8.3.65961e2.hex`, `firmware-seeed_solar_node-2.8.3.65961e2.uf2` |
 | [`solarxiao_e22p/`](solarxiao_e22p/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.3.65961e2-ota.zip`, `firmware-solarxiao_e22p-2.8.3.65961e2-ota.zip`, `firmware-solarxiao_e22p-2.8.3.65961e2.hex`, `firmware-solarxiao_e22p-2.8.3.65961e2.uf2` |
+| [`spicy_e22p_esp32s3/`](spicy_e22p_esp32s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-spicy_e22p_esp32s3-2.8.3.65961e2.bin`, `firmware-spicy_e22p_esp32s3-2.8.3.65961e2.factory.bin`, `littlefs-spicy_e22p_esp32s3-2.8.3.65961e2.bin`, `mt-esp32s3-ota.bin` |
 | [`spicy_e22p_i2c/`](spicy_e22p_i2c/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.3.65961e2-ota.zip`, `firmware-spicy_e22p_i2c-2.8.3.65961e2-ota.zip`, `firmware-spicy_e22p_i2c-2.8.3.65961e2.hex`, `firmware-spicy_e22p_i2c-2.8.3.65961e2.uf2` |
+| [`spicy_m33_esp32s3/`](spicy_m33_esp32s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-spicy_m33_esp32s3-2.8.3.65961e2.bin`, `firmware-spicy_m33_esp32s3-2.8.3.65961e2.factory.bin`, `littlefs-spicy_m33_esp32s3-2.8.3.65961e2.bin`, `mt-esp32s3-ota.bin` |
 | [`spicy_m33_i2c/`](spicy_m33_i2c/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.3.65961e2-ota.zip`, `firmware-spicy_m33_i2c-2.8.3.65961e2-ota.zip`, `firmware-spicy_m33_i2c-2.8.3.65961e2.hex`, `firmware-spicy_m33_i2c-2.8.3.65961e2.uf2` |
 | [`station-g2/`](station-g2/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g2-2.8.3.65961e2.bin`, `firmware-station-g2-2.8.3.65961e2.factory.bin`, `littlefs-station-g2-2.8.3.65961e2.bin`, `mt-esp32s3-ota.bin` |
 | [`station-g3/`](station-g3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g3-2.8.3.65961e2.bin`, `firmware-station-g3-2.8.3.65961e2.factory.bin`, `littlefs-station-g3-2.8.3.65961e2.bin`, `mt-esp32s3-ota.bin` |
