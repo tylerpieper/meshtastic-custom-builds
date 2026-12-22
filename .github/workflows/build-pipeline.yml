@@ -91,6 +91,16 @@ jobs:
       - name: Clean workspace before build
         run: |
           rm -rf overlay firmware artifact_output
+          PIO_DIR="${PLATFORMIO_CORE_DIR:-/pio-cache}"
+          # Work around pioarduino arduino.py::validate_platformio_path() requiring ".platformio" in path:
+          # When HybridCompile leaves a mutated sdkconfig inside framework-arduinoespressif32-libs*,
+          # safe_framework_cleanup() silently skips deletion on /pio-cache, leaking prior custom_sdkconfig
+          # settings (e.g. Proximity OTA's PERIPHERAL=n) into subsequent ESP32 builds.
+          if [ -d "${PIO_DIR}/packages" ] && find "${PIO_DIR}/packages" -maxdepth 3 -path "*framework-arduinoespressif32-libs*" -name "sdkconfig" 2>/dev/null | grep -q .; then
+            echo "Removing mutated framework-arduinoespressif32* packages from ${PIO_DIR}/packages for clean HybridCompile..."
+            rm -rf "${PIO_DIR}/packages"/framework-arduinoespressif32 "${PIO_DIR}/packages"/framework-arduinoespressif32@* \
+                   "${PIO_DIR}/packages"/framework-arduinoespressif32-libs "${PIO_DIR}/packages"/framework-arduinoespressif32-libs@*
+          fi
 
       - name: Checkout custom overlay repository
         uses: actions/checkout@v4
