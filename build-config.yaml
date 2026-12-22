@@ -47,6 +47,22 @@ variants:
       description: "Custom nRF52840 + Ebyte E22P I2C variant."
       repo_url: "https://github.com/KF7R/spicy-meshtastic-firmware"
 
+    # XXtra Spicy M33 ESP32-S3 (Seeed XIAO ESP32-S3 + Ebyte E22-900M33S)
+    - name: "spicy_m33_esp32s3"
+      variant_dir: "esp32s3/spicy_m33_esp32s3"
+      pio_env: "spicy_m33_esp32s3"
+      build_vanilla: true
+      min_version: "2.5.0"
+      description: "Custom Seeed XIAO ESP32-S3 + Ebyte E22-900M33S (2W / 33dBm) I2C variant (SX126X_MAX_POWER=8)."
+
+    # XXtra Spicy E22P ESP32-S3 (Seeed XIAO ESP32-S3 + Ebyte E22P)
+    - name: "spicy_e22p_esp32s3"
+      variant_dir: "esp32s3/spicy_e22p_esp32s3"
+      pio_env: "spicy_e22p_esp32s3"
+      build_vanilla: true
+      min_version: "2.5.0"
+      description: "Custom Seeed XIAO ESP32-S3 + Ebyte E22P (1W / 30dBm) I2C variant (SX126X_POWER_EN=GPIO6, TX_GAIN_LORA=8)."
+
     # Station G3 with Waveshare ESP32-S3-ETH interposer
     - name: "station-g3-waveshare-eth"
       variant_dir: "esp32s3/station-g3-waveshare-eth"
@@ -318,7 +334,7 @@ variants:
 # ============================================================================
 # Each profile defines a set of upstream PRs, local patches, and build flags.
 # `profile_name` is used directly as the directory name under builds/
-# (e.g. "pr-10531 - Multi MQTT", "games - Full Suite").
+# (e.g. "pr-12680 - Multi MQTT", "games - Full Suite").
 #
 # `min_version` / `max_version` enforces minimum/maximum upstream firmware
 # tag compatibility (e.g. "2.8.0") to prevent compiling unsupported features
@@ -335,20 +351,24 @@ variants:
 # For any profile build, the CI automatically generates a README.md containing
 # metadata, descriptions, and available artifacts.
 custom_profiles:
-  - profile_name: "pr-10531 - Multi MQTT"
+  - profile_name: "pr-12680 - Multi MQTT"
     short_name: "MQTT-Multi"
     enabled: true
     min_version: "2.8.0"
-    summary: "Allow MQTT uplinks to uplink multiple copies of packets"
-    description: "Upstream PR #10531: Allow MQTT uplinks to uplink multiple copies of packets for analytics"
+    summary: "Allow MQTT uplinks to uplink multiple copies of packets (with default-broker guard)"
+    description: "Upstream PR #12680: Add USERPREFS_MQTT_UPLINK_ALL_SEEN with default-broker guard to uplink duplicate and overheard packet copies to private MQTT brokers for analytics"
     upstream_prs:
-      - 10531
+      - 12680
     local_patches: []
+    build_flags: "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1"
     target_variants:
       # Custom nRF52840 variants
       - "spicy_e22p_i2c"
       - "spicy_m33_i2c"
       - "solarxiao_e22p"
+      # Custom ESP32-S3 Spicy variants
+      - "spicy_m33_esp32s3"
+      - "spicy_e22p_esp32s3"
 
       # ESP32 / ESP32-S3 boards
       - "heltec-v3"
