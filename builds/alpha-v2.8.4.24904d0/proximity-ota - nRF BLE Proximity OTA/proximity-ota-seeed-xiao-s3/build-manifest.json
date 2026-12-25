@@ -1,0 +1,24 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "proximity-ota - nRF BLE Proximity OTA",
+  "variant_name": "proximity-ota-seeed-xiao-s3",
+  "pio_env": "proximity-ota-seeed-xiao-s3",
+  "is_custom_variant": true,
+  "variant_dir": "esp32s3/proximity_ota_seeed_xiao_s3",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T07:08:18Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/proximity-ota - nRF BLE Proximity OTA/proximity-ota-seeed-xiao-s3",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-proximity-ota-seeed-xiao-s3-2.8.4.24904d0.bin",
+    "firmware-proximity-ota-seeed-xiao-s3-2.8.4.24904d0.factory.bin",
+    "firmware-proximity-ota-seeed-xiao-s3-2.8.4.24904d0.mt.json"
+  ]
+}

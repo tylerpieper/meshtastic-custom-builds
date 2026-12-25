@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798156800,
+  "platformioTarget": "spicy_e22p_i2c",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-spicy_e22p_i2c-2.8.4.24904d0.elf",
+      "md5": "fdf32fd30f594e494fe5615630b13ae1",
+      "bytes": 1201788
+    },
+    {
+      "name": "firmware-spicy_e22p_i2c-2.8.4.24904d0.hex",
+      "md5": "83777bb37b4449f00cbc2be8a6190d34",
+      "bytes": 2080572
+    },
+    {
+      "name": "firmware-spicy_e22p_i2c-2.8.4.24904d0.uf2",
+      "md5": "08c600cbf57daa92ad061816ce255529",
+      "bytes": 1479680
+    },
+    {
+      "name": "firmware-spicy_e22p_i2c-2.8.4.24904d0-ota.zip",
+      "md5": "2afef7de47b7c7556b135ed853894e03",
+      "bytes": 740649
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97136,
+  "flash_bytes": 739672,
+  "hwModel": 88,
+  "hwModelSlug": "XIAO_NRF52_KIT",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "XXtra Spicy E22P I2C",
+  "supportLevel": 1,
+  "images": [
+    "seeed_xiao_nrf52_kit.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

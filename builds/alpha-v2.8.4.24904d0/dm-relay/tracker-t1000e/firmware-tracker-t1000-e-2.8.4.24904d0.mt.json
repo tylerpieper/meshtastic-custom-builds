@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798156800,
+  "platformioTarget": "tracker-t1000-e",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-tracker-t1000-e-2.8.4.24904d0.elf",
+      "md5": "09f89e6f4f4358e78fcad749b43d0378",
+      "bytes": 866260
+    },
+    {
+      "name": "firmware-tracker-t1000-e-2.8.4.24904d0.hex",
+      "md5": "d48f1a2f73a192842175a56b35d4437c",
+      "bytes": 1469855
+    },
+    {
+      "name": "firmware-tracker-t1000-e-2.8.4.24904d0.uf2",
+      "md5": "1d4dc66435d2da0ccf8fcfdca310c4a2",
+      "bytes": 1045504
+    },
+    {
+      "name": "firmware-tracker-t1000-e-2.8.4.24904d0-ota.zip",
+      "md5": "dbfd241c53fd28fd1542ab4ac399a3d1",
+      "bytes": 523525
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86408,
+  "flash_bytes": 522544,
+  "hwModel": 71,
+  "hwModelSlug": "TRACKER_T1000_E",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed SenseCAP T1000-E",
+  "supportLevel": 1,
+  "images": [
+    "tracker-t1000-e.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

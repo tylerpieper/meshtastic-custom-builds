@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798156800,
+  "platformioTarget": "heltec-mesh-tower-v2",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-tower-v2-2.8.4.24904d0.elf",
+      "md5": "92f8056b0b661d9c57933cb3647ccc07",
+      "bytes": 1207304
+    },
+    {
+      "name": "firmware-heltec-mesh-tower-v2-2.8.4.24904d0.hex",
+      "md5": "e27b17e31fe3b3edc43dd6653a5d4597",
+      "bytes": 2085191
+    },
+    {
+      "name": "firmware-heltec-mesh-tower-v2-2.8.4.24904d0.uf2",
+      "md5": "c4279df2bd9e35b1bcb5c5dbf2a3ad27",
+      "bytes": 1482752
+    },
+    {
+      "name": "firmware-heltec-mesh-tower-v2-2.8.4.24904d0-ota.zip",
+      "md5": "2cf6e2047cbb7a616478a8be5928d845",
+      "bytes": 742325
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96648,
+  "flash_bytes": 741312,
+  "hwModel": 139,
+  "hwModelSlug": "HELTEC_MESH_TOWER_V2",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "Heltec MeshTower V2",
+  "supportLevel": 1,
+  "images": [
+    "heltec-mesh-tower-v2.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

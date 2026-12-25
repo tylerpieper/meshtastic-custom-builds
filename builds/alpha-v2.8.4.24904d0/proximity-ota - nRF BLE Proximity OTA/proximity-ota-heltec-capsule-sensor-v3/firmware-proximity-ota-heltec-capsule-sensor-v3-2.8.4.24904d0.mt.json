@@ -1,0 +1,81 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798156800,
+  "platformioTarget": "proximity-ota-heltec-capsule-sensor-v3",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.24904d0.elf",
+      "md5": "13c52015cf8f7f0166ec54940f2a23fd",
+      "bytes": 26885284
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.24904d0.bin",
+      "md5": "de2da513a316635fdf1bf537619070a5",
+      "bytes": 1027264,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.24904d0.factory.bin",
+      "md5": "4ea9c0e6c0f4c83d35153b712a04f9d9",
+      "bytes": 1092800
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88632,
+  "flash_bytes": 1027343,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "phy_init",
+      "type": "data",
+      "subtype": "phy",
+      "offset": "0x00E000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "factory",
+      "type": "app",
+      "subtype": "factory",
+      "offset": "0x010000",
+      "size": "0x200000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x210000",
+      "size": "0x020000",
+      "flags": ""
+    },
+    {
+      "name": "fwstore",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x230000",
+      "size": "0x5D0000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 65,
+  "hwModelSlug": "HELTEC_CAPSULE_SENSOR_V3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec Capsule Sensor V3 nRF BLE Proximity OTA",
+  "supportLevel": 3,
+  "tags": [
+    "Heltec"
+  ],
+  "partitionScheme": "8MB"
+}

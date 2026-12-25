@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "games - Full Suite",
+  "variant_name": "tbeam-s3-core",
+  "pio_env": "tbeam-s3-core",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "games-conditional.patch",
+  "build_flags": "-D BASEUI_HAS_GAMES=1",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T04:40:51Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/games - Full Suite/tbeam-s3-core",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-tbeam-s3-core-2.8.4.24904d0.bin",
+    "firmware-tbeam-s3-core-2.8.4.24904d0.factory.bin",
+    "firmware-tbeam-s3-core-2.8.4.24904d0.mt.json",
+    "littlefs-tbeam-s3-core-2.8.4.24904d0.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}

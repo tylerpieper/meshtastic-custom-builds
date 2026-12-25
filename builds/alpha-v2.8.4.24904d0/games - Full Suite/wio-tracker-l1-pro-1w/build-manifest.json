@@ -1,0 +1,25 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "games - Full Suite",
+  "variant_name": "wio-tracker-l1-pro-1w",
+  "pio_env": "seeed_wio_tracker_L1_Pro_1W",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "games-conditional.patch",
+  "build_flags": "-D BASEUI_HAS_GAMES=1",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T02:19:36Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/games - Full Suite/wio-tracker-l1-pro-1w",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.24904d0-ota.zip",
+    "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.24904d0.hex",
+    "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.24904d0.mt.json",
+    "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.24904d0.uf2"
+  ]
+}

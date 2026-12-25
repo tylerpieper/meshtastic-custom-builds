@@ -1,0 +1,25 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "inkhud - Tucson Map",
+  "variant_name": "heltec-mesh-pocket-10000-inkhud",
+  "pio_env": "heltec-mesh-pocket-10000-inkhud",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "tucson-map-tile.patch",
+  "build_flags": "-DMESHTASTIC_EXCLUDE_ENVIRONMENTAL_SENSOR_EXTERNAL=1",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T06:15:51Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/inkhud - Tucson Map/heltec-mesh-pocket-10000-inkhud",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-mesh-pocket-10000-inkhud-2.8.4.24904d0-ota.zip",
+    "firmware-heltec-mesh-pocket-10000-inkhud-2.8.4.24904d0.hex",
+    "firmware-heltec-mesh-pocket-10000-inkhud-2.8.4.24904d0.mt.json",
+    "firmware-heltec-mesh-pocket-10000-inkhud-2.8.4.24904d0.uf2"
+  ]
+}

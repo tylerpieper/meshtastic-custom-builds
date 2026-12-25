@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "games - Chirpy Only",
+  "variant_name": "heltec-v3",
+  "pio_env": "heltec-v3",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "games-conditional.patch",
+  "build_flags": "-D BASEUI_HAS_GAMES=1 -D GAMES_ENABLE_SNAKE=0 -D GAMES_ENABLE_TETRIS=0 -D GAMES_ENABLE_BREAKOUT=0 -D GAMES_ENABLE_CHIRPY=1",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T05:00:50Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/games - Chirpy Only/heltec-v3",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-v3-2.8.4.24904d0.bin",
+    "firmware-heltec-v3-2.8.4.24904d0.factory.bin",
+    "firmware-heltec-v3-2.8.4.24904d0.mt.json",
+    "littlefs-heltec-v3-2.8.4.24904d0.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}

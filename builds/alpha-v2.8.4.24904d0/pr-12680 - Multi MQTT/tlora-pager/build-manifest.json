@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "pr-12680 - Multi MQTT",
+  "variant_name": "tlora-pager",
+  "pio_env": "tlora-pager",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "12680",
+  "local_patches": "",
+  "build_flags": "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T03:44:26Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/pr-12680 - Multi MQTT/tlora-pager",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-tlora-pager-2.8.4.24904d0.bin",
+    "firmware-tlora-pager-2.8.4.24904d0.factory.bin",
+    "firmware-tlora-pager-2.8.4.24904d0.mt.json",
+    "littlefs-tlora-pager-2.8.4.24904d0.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
