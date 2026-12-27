@@ -1,7 +1,7 @@
 # PR Build: pr-12680 - Multi MQTT
 
 > **Target Release:** `alpha-v2.8.4.518d1da`  
-> **Generated:** `2026-12-27 13:17:44 UTC`  
+> **Generated:** `2026-12-27 13:38:03 UTC`  
 > **Profile Summary:** Allow MQTT uplinks to uplink multiple copies of packets (with default-broker guard)  
 
 ---
@@ -78,3 +78,4 @@ This PR re-architects `USERPREFS_MQTT_UPLINK_ALL_SEEN` onto current `develop` so
 | [`solarxiao_e22p/`](solarxiao_e22p/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.4.518d1da-ota.zip`, `firmware-solarxiao_e22p-2.8.4.518d1da-ota.zip`, `firmware-solarxiao_e22p-2.8.4.518d1da.hex`, `firmware-solarxiao_e22p-2.8.4.518d1da.uf2` |
 | [`station-g2/`](station-g2/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g2-2.8.4.518d1da.bin`, `firmware-station-g2-2.8.4.518d1da.factory.bin`, `littlefs-station-g2-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`station-g3/`](station-g3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g3-2.8.4.518d1da.bin`, `firmware-station-g3-2.8.4.518d1da.factory.bin`, `littlefs-station-g3-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
+| [`station-g3-waveshare-eth/`](station-g3-waveshare-eth/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin`, `firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin`, `littlefs-station-g3-waveshare-eth-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |

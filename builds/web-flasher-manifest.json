@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:17:44Z",
+  "generatedAt": "2026-12-27T13:38:03Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -665,6 +665,29 @@
       "partitionScheme": "8MB"
     },
     {
+      "key": "station-g3-waveshare-eth",
+      "platformioTarget": "station-g3-waveshare-eth",
+      "variantName": "station-g3-waveshare-eth",
+      "displayName": "Station G3 (Waveshare ESP32-S3-ETH)",
+      "architecture": "esp32-s3",
+      "hwModel": 134,
+      "hwModelSlug": "STATION_G3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "station-g3.svg"
+      ],
+      "tags": [
+        "B&Q"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB",
+      "customDescription": "Station G3 with Waveshare ESP32-S3-ETH W5500 interposer and custom Ethernet + BLE Unified OTA bootloader (0x650000).",
+      "customRepoUrl": "https://github.com/tylerpieper/station-g3-esp32-s3-eth"
+    },
+    {
       "key": "chatter2",
       "platformioTarget": "chatter2",
       "variantName": "chatter2",
@@ -806,6 +829,16 @@
             "mtJson": "firmware-station-g3-2.8.4.518d1da.mt.json",
             "factoryBin": "firmware-station-g3-2.8.4.518d1da.factory.bin",
             "updateBin": "firmware-station-g3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "station-g3-waveshare-eth",
+            "variantName": "station-g3-waveshare-eth",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/station-g3-waveshare-eth",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/station-g3-waveshare-eth",
+            "mtJson": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin"
           }
         ]
       },
@@ -841,6 +874,16 @@
             "mtJson": "firmware-spicy_m33_i2c-2.8.4.518d1da.mt.json",
             "uf2File": "firmware-spicy_m33_i2c-2.8.4.518d1da.uf2",
             "otaZip": "firmware-spicy_m33_i2c-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "station-g3-waveshare-eth",
+            "variantName": "station-g3-waveshare-eth",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/station-g3-waveshare-eth",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/station-g3-waveshare-eth",
+            "mtJson": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin"
           }
         ]
       }
