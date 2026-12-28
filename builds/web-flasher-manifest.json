@@ -1,8 +1,27 @@
 {
-  "generatedAt": "2026-12-27T13:38:03Z",
+  "generatedAt": "2026-12-28T00:29:22Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
+    {
+      "key": "axiometa-genesis-mini",
+      "platformioTarget": "axiometa-genesis-mini",
+      "variantName": "axiometa-genesis-mini",
+      "displayName": "Axiometa Genesis Mini",
+      "architecture": "esp32-s3",
+      "hwModel": 148,
+      "hwModelSlug": "AXIOMETA_GENESIS_MINI",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "axiometa-genesis-mini.svg"
+      ],
+      "tags": [],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "4MB"
+    },
     {
       "key": "heltec-mesh-node-t096",
       "platformioTarget": "heltec-mesh-node-t096",
@@ -386,6 +405,27 @@
       "partitionScheme": ""
     },
     {
+      "key": "seeed_mesh_tracker_X1",
+      "platformioTarget": "seeed_mesh_tracker_X1",
+      "variantName": "tracker-x1",
+      "displayName": "Seeed SenseCAP Mesh-Tracker-X1",
+      "architecture": "nrf52840",
+      "hwModel": 128,
+      "hwModelSlug": "MESH_TRACKER_X1",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed_mesh_tracker_x1.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
       "key": "seeed_solar_node",
       "platformioTarget": "seeed_solar_node",
       "variantName": "seeed-p1-pro",
@@ -435,6 +475,27 @@
       "architecture": "nrf52840",
       "hwModel": 99,
       "hwModelSlug": "SEEED_WIO_TRACKER_L1",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l1_case.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L1_Pro_1W",
+      "platformioTarget": "seeed_wio_tracker_L1_Pro_1W",
+      "variantName": "wio-tracker-l1-pro-1w",
+      "displayName": "Seeed Wio Tracker L1 Pro 1W",
+      "architecture": "nrf52840",
+      "hwModel": 144,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L1_PRO_1W",
       "activelySupported": true,
       "supportLevel": 1,
       "images": [
@@ -625,6 +686,118 @@
       "partitionScheme": "16MB"
     },
     {
+      "key": "proximity-ota-heltec-capsule-sensor-v3",
+      "platformioTarget": "proximity-ota-heltec-capsule-sensor-v3",
+      "variantName": "proximity-ota-heltec-capsule-sensor-v3",
+      "displayName": "Heltec Capsule Sensor V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 65,
+      "hwModelSlug": "HELTEC_CAPSULE_SENSOR_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "proximity-ota-heltec-capsule-sensor-v3.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec Capsule Sensor V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "heltec-mesh-pocket-5000-inkhud",
+      "platformioTarget": "heltec-mesh-pocket-5000-inkhud",
+      "variantName": "heltec-mesh-pocket-5000-inkhud",
+      "displayName": "Heltec Mesh Pocket",
+      "architecture": "nrf52840",
+      "hwModel": 94,
+      "hwModelSlug": "HELTEC_MESH_POCKET",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-mesh-pocket-5000-inkhud.svg"
+      ],
+      "tags": [],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
+      "key": "proximity-ota-heltec-v3",
+      "platformioTarget": "proximity-ota-heltec-v3",
+      "variantName": "proximity-ota-heltec-v3",
+      "displayName": "Heltec V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 43,
+      "hwModelSlug": "HELTEC_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-v3.svg",
+        "heltec-v3-case.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-heltec-v4",
+      "platformioTarget": "proximity-ota-heltec-v4",
+      "variantName": "proximity-ota-heltec-v4",
+      "displayName": "Heltec V4 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 110,
+      "hwModelSlug": "HELTEC_V4",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec_v4.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB",
+      "customDescription": "Heltec V4 / V4.3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
+      "key": "proximity-ota-heltec-wsl-v3",
+      "platformioTarget": "proximity-ota-heltec-wsl-v3",
+      "variantName": "proximity-ota-heltec-wsl-v3",
+      "displayName": "Heltec Wireless Stick Lite V3 nRF BLE Proximity OTA",
+      "architecture": "esp32-s3",
+      "hwModel": 44,
+      "hwModelSlug": "HELTEC_WSL_V3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-wsl-v3.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB",
+      "customDescription": "Heltec Wireless Stick Lite V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only).",
+      "customRepoUrl": "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+    },
+    {
       "key": "tbeam",
       "platformioTarget": "tbeam",
       "variantName": "tbeam",
@@ -748,6 +921,676 @@
   "releases": {
     "alpha": [
       {
+        "id": "alpha-v2.8.4.518d1da/dm-relay",
+        "title": "2.8.4.518d1da/DM-Relay",
+        "version": "2.8.4.518d1da",
+        "channel": "alpha",
+        "profile": "dm-relay",
+        "shortProfile": "DM-Relay",
+        "summary": "DM Relay: Rebroadcasts DMs from favorited nodes as 2-hop mesh broadcasts",
+        "description": "Custom DMRelayModule:\nListens for incoming direct messages (DMs) from favorited nodes (`nodeDB->isFavorite(from)`).\nWhen received, rebroadcasts the message payload to the primary channel (channel 0) as a 2-hop broadcast.\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/dm-relay/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
+        "targets": [
+          {
+            "board": "axiometa-genesis-mini",
+            "variantName": "axiometa-genesis-mini",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/axiometa-genesis-mini",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/axiometa-genesis-mini",
+            "mtJson": "firmware-axiometa-genesis-mini-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "chatter2",
+            "variantName": "chatter2",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/chatter2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/chatter2",
+            "mtJson": "firmware-chatter2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-chatter2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-chatter2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-mesh-pocket-10000",
+            "variantName": "heltec-mesh-pocket-10000",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-mesh-pocket-10000",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-mesh-pocket-10000",
+            "mtJson": "firmware-heltec-mesh-pocket-10000-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-pocket-10000-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-pocket-10000-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-mesh-pocket-5000",
+            "variantName": "heltec-mesh-pocket-5000",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-mesh-pocket-5000",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-mesh-pocket-5000",
+            "mtJson": "firmware-heltec-mesh-pocket-5000-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-pocket-5000-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-pocket-5000-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-mesh-node-t096",
+            "variantName": "heltec-t096",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-t096",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-t096",
+            "mtJson": "firmware-heltec-mesh-node-t096-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-node-t096-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-node-t096-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-mesh-node-t114",
+            "variantName": "heltec-t114",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-t114",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-t114",
+            "mtJson": "firmware-heltec-mesh-node-t114-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-node-t114-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-node-t114-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-v3",
+            "variantName": "heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4",
+            "variantName": "heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-tft",
+            "variantName": "heltec-v4-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4-tft",
+            "mtJson": "firmware-heltec-v4-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-tft-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-r8-oled",
+            "variantName": "heltec-v4r8",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4r8",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-v4r8",
+            "mtJson": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-wireless-tracker-v2",
+            "variantName": "heltec-wireless-tracker-v2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/heltec-wireless-tracker-v2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/heltec-wireless-tracker-v2",
+            "mtJson": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "m5stack-cardputer-adv",
+            "variantName": "m5stack-cardputer-adv",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/m5stack-cardputer-adv",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/m5stack-cardputer-adv",
+            "mtJson": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "meshtiny",
+            "variantName": "meshtiny",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/meshtiny",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/meshtiny",
+            "mtJson": "firmware-meshtiny-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-meshtiny-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-meshtiny-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "muzi-base",
+            "variantName": "muzi-base",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/muzi-base",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/muzi-base",
+            "mtJson": "firmware-muzi-base-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-muzi-base-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-muzi-base-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "picomputer-s3",
+            "variantName": "picomputer-s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/picomputer-s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/picomputer-s3",
+            "mtJson": "firmware-picomputer-s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-picomputer-s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-picomputer-s3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "picomputer-s3-tft",
+            "variantName": "picomputer-s3-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/picomputer-s3-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/picomputer-s3-tft",
+            "mtJson": "firmware-picomputer-s3-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-picomputer-s3-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-picomputer-s3-tft-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "rak_wismeshtag",
+            "variantName": "rak-wismeshtag",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/rak-wismeshtag",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/rak-wismeshtag",
+            "mtJson": "firmware-rak_wismeshtag-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak_wismeshtag-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak_wismeshtag-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "rak3401-1watt",
+            "variantName": "rak3401-1watt",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/rak3401-1watt",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/rak3401-1watt",
+            "mtJson": "firmware-rak3401-1watt-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak3401-1watt-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak3401-1watt-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "rak4631",
+            "variantName": "rak4631",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/rak4631",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/rak4631",
+            "mtJson": "firmware-rak4631-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak4631-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak4631-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "seeed_solar_node",
+            "variantName": "seeed-p1-pro",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/seeed-p1-pro",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/seeed-p1-pro",
+            "mtJson": "firmware-seeed_solar_node-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_solar_node-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_solar_node-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "solarxiao_e22p",
+            "variantName": "solarxiao_e22p",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/solarxiao_e22p",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/solarxiao_e22p",
+            "mtJson": "firmware-solarxiao_e22p-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-solarxiao_e22p-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-solarxiao_e22p-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "spicy_e22p_esp32s3",
+            "variantName": "spicy_e22p_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/spicy_e22p_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/spicy_e22p_esp32s3",
+            "mtJson": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "spicy_e22p_i2c",
+            "variantName": "spicy_e22p_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/spicy_e22p_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/spicy_e22p_i2c",
+            "mtJson": "firmware-spicy_e22p_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-spicy_e22p_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-spicy_e22p_i2c-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "spicy_m33_esp32s3",
+            "variantName": "spicy_m33_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/spicy_m33_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/spicy_m33_esp32s3",
+            "mtJson": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "spicy_m33_i2c",
+            "variantName": "spicy_m33_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/spicy_m33_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/spicy_m33_i2c",
+            "mtJson": "firmware-spicy_m33_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-spicy_m33_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-spicy_m33_i2c-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "station-g2",
+            "variantName": "station-g2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/station-g2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/station-g2",
+            "mtJson": "firmware-station-g2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "station-g3",
+            "variantName": "station-g3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/station-g3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/station-g3",
+            "mtJson": "firmware-station-g3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-deck",
+            "variantName": "t-deck",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/t-deck",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/t-deck",
+            "mtJson": "firmware-t-deck-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-echo",
+            "variantName": "t-echo",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/t-echo",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/t-echo",
+            "mtJson": "firmware-t-echo-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-t-echo-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-t-echo-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "tbeam",
+            "variantName": "tbeam",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/tbeam",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/tbeam",
+            "mtJson": "firmware-tbeam-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tbeam-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tbeam-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tlora-pager",
+            "variantName": "tlora-pager",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/tlora-pager",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/tlora-pager",
+            "mtJson": "firmware-tlora-pager-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tlora-pager-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tlora-pager-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tracker-t1000-e",
+            "variantName": "tracker-t1000e",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/tracker-t1000e",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/tracker-t1000e",
+            "mtJson": "firmware-tracker-t1000-e-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-tracker-t1000-e-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-tracker-t1000-e-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "seeed_mesh_tracker_X1",
+            "variantName": "tracker-x1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/tracker-x1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/tracker-x1",
+            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1",
+            "variantName": "wio-tracker-l1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/wio-tracker-l1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/wio-tracker-l1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1_Pro_1W",
+            "variantName": "wio-tracker-l1-pro-1w",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/dm-relay/wio-tracker-l1-pro-1w",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/dm-relay/wio-tracker-l1-pro-1w",
+            "mtJson": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da-ota.zip"
+          }
+        ]
+      },
+      {
+        "id": "alpha-v2.8.4.518d1da/games - Chirpy Only",
+        "title": "2.8.4.518d1da/Games-Chirpy",
+        "version": "2.8.4.518d1da",
+        "channel": "alpha",
+        "profile": "games - Chirpy Only",
+        "shortProfile": "Games-Chirpy",
+        "summary": "BaseUI Chirpy Runner (Single-Button / Jump-Only Arcade Game)",
+        "description": "BaseUI Games module enabled strictly for Chirpy Runner (single-button jump game).\nDirectional games (Snake, Tetris, Breakout) are disabled because these hardware targets feature only 1 or 2 push buttons.\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
+        "targets": [
+          {
+            "board": "heltec-mesh-node-t096",
+            "variantName": "heltec-t096",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-t096",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-t096",
+            "mtJson": "firmware-heltec-mesh-node-t096-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-node-t096-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-node-t096-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-mesh-node-t1",
+            "variantName": "heltec-t1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-t1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-t1",
+            "mtJson": "firmware-heltec-mesh-node-t1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-node-t1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-node-t1-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-mesh-node-t114",
+            "variantName": "heltec-t114",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-t114",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-t114",
+            "mtJson": "firmware-heltec-mesh-node-t114-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-node-t114-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-node-t114-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "heltec-v3",
+            "variantName": "heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4",
+            "variantName": "heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-r8-oled",
+            "variantName": "heltec-v4r8",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-v4r8",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-v4r8",
+            "mtJson": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-r8-tft",
+            "variantName": "heltec-v4r8-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-v4r8-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-v4r8-tft",
+            "mtJson": "firmware-heltec-v4-r8-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-r8-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-r8-tft-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-wireless-tracker-v2",
+            "variantName": "heltec-wireless-tracker-v2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/heltec-wireless-tracker-v2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/heltec-wireless-tracker-v2",
+            "mtJson": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "rak4631",
+            "variantName": "rak4631",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/rak4631",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/rak4631",
+            "mtJson": "firmware-rak4631-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak4631-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak4631-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "station-g2",
+            "variantName": "station-g2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/station-g2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/station-g2",
+            "mtJson": "firmware-station-g2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "station-g3",
+            "variantName": "station-g3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/station-g3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/station-g3",
+            "mtJson": "firmware-station-g3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-station-g3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-station-g3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-beam-1w",
+            "variantName": "t-beam-1w",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/t-beam-1w",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/t-beam-1w",
+            "mtJson": "firmware-t-beam-1w-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-beam-1w-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-beam-1w-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tbeam",
+            "variantName": "tbeam",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/tbeam",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/tbeam",
+            "mtJson": "firmware-tbeam-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tbeam-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tbeam-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tlora-t3s3-v1",
+            "variantName": "tlora-t3s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Chirpy Only/tlora-t3s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Chirpy%20Only/tlora-t3s3",
+            "mtJson": "firmware-tlora-t3s3-v1-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tlora-t3s3-v1-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tlora-t3s3-v1-2.8.4.518d1da.bin"
+          }
+        ]
+      },
+      {
+        "id": "alpha-v2.8.4.518d1da/games - Full Suite",
+        "title": "2.8.4.518d1da/Games-Full",
+        "version": "2.8.4.518d1da",
+        "channel": "alpha",
+        "profile": "games - Full Suite",
+        "shortProfile": "Games-Full",
+        "summary": "BaseUI Full Games Suite (Snake, Tetris, Chirpy Runner, Breakout)",
+        "description": "BaseUI Games module enabled with the complete 4-game arcade suite:\n* **Snake**\n* **Tetris**\n* **Chirpy Runner**\n* **Breakout**\n\nTargeting devices that feature 4-way D-Pads, 5-way joysticks, physical keyboards, rotary encoders, or trackballs.\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
+        "targets": [
+          {
+            "board": "axiometa-genesis-mini",
+            "variantName": "axiometa-genesis-mini",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/axiometa-genesis-mini",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/axiometa-genesis-mini",
+            "mtJson": "firmware-axiometa-genesis-mini-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "chatter2",
+            "variantName": "chatter2",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/chatter2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/chatter2",
+            "mtJson": "firmware-chatter2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-chatter2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-chatter2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "m5stack-cardputer-adv",
+            "variantName": "m5stack-cardputer-adv",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/m5stack-cardputer-adv",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/m5stack-cardputer-adv",
+            "mtJson": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-m5stack-cardputer-adv-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "meshtiny",
+            "variantName": "meshtiny",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/meshtiny",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/meshtiny",
+            "mtJson": "firmware-meshtiny-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-meshtiny-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-meshtiny-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "muzi-base",
+            "variantName": "muzi-base",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/muzi-base",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/muzi-base",
+            "mtJson": "firmware-muzi-base-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-muzi-base-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-muzi-base-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "picomputer-s3",
+            "variantName": "picomputer-s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/picomputer-s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/picomputer-s3",
+            "mtJson": "firmware-picomputer-s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-picomputer-s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-picomputer-s3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-deck",
+            "variantName": "t-deck",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/t-deck",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/t-deck",
+            "mtJson": "firmware-t-deck-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tbeam-s3-core",
+            "variantName": "tbeam-s3-core",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/tbeam-s3-core",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/tbeam-s3-core",
+            "mtJson": "firmware-tbeam-s3-core-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tbeam-s3-core-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tbeam-s3-core-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tlora-pager",
+            "variantName": "tlora-pager",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/tlora-pager",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/tlora-pager",
+            "mtJson": "firmware-tlora-pager-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tlora-pager-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tlora-pager-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "seeed_wio_tracker_L1",
+            "variantName": "wio-tracker-l1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/wio-tracker-l1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/wio-tracker-l1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1_Pro_1W",
+            "variantName": "wio-tracker-l1-pro-1w",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/games - Full Suite/wio-tracker-l1-pro-1w",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/games%20-%20Full%20Suite/wio-tracker-l1-pro-1w",
+            "mtJson": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.4.518d1da-ota.zip"
+          }
+        ]
+      },
+      {
+        "id": "alpha-v2.8.4.518d1da/inkhud - Tucson Map",
+        "title": "2.8.4.518d1da/InkHUD-Tucson",
+        "version": "2.8.4.518d1da",
+        "channel": "alpha",
+        "profile": "inkhud - Tucson Map",
+        "shortProfile": "InkHUD-Tucson",
+        "summary": "InkHUD with offline Tucson map tiles for Heltec MeshPocket (10k & 5k)",
+        "description": "Heltec MeshPocket 10,000 mAh & 5,000 mAh with offline InkHUD Map Tiles for Tucson, AZ.\nFeatures 32 tiles at zooms 11 and 12 with LZ4 compression (~137 KB).\nIncludes flash optimization (-DMESHTASTIC_EXCLUDE_ENVIRONMENTAL_SENSOR_EXTERNAL=1).\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/inkhud%20-%20Tucson%20Map/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/inkhud%20-%20Tucson%20Map",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
+        "targets": [
+          {
+            "board": "heltec-mesh-pocket-5000-inkhud",
+            "variantName": "heltec-mesh-pocket-5000-inkhud",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/inkhud - Tucson Map/heltec-mesh-pocket-5000-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/inkhud%20-%20Tucson%20Map/heltec-mesh-pocket-5000-inkhud",
+            "mtJson": "firmware-heltec-mesh-pocket-5000-inkhud-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-heltec-mesh-pocket-5000-inkhud-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-heltec-mesh-pocket-5000-inkhud-2.8.4.518d1da-ota.zip"
+          }
+        ]
+      },
+      {
         "id": "alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT",
         "title": "2.8.4.518d1da/MQTT-Multi",
         "version": "2.8.4.518d1da",
@@ -760,6 +1603,66 @@
         "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT",
         "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
+          {
+            "board": "axiometa-genesis-mini",
+            "variantName": "axiometa-genesis-mini",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/axiometa-genesis-mini",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/axiometa-genesis-mini",
+            "mtJson": "firmware-axiometa-genesis-mini-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-axiometa-genesis-mini-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "chatter2",
+            "variantName": "chatter2",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/chatter2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/chatter2",
+            "mtJson": "firmware-chatter2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-chatter2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-chatter2-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v3",
+            "variantName": "heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4",
+            "variantName": "heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-tft",
+            "variantName": "heltec-v4-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/heltec-v4-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/heltec-v4-tft",
+            "mtJson": "firmware-heltec-v4-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-tft-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "heltec-v4-r8-oled",
+            "variantName": "heltec-v4r8",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/heltec-v4r8",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/heltec-v4r8",
+            "mtJson": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-r8-oled-2.8.4.518d1da.bin"
+          },
           {
             "board": "heltec-v4-r8-tft",
             "variantName": "heltec-v4r8-tft",
@@ -811,6 +1714,36 @@
             "otaZip": "firmware-solarxiao_e22p-2.8.4.518d1da-ota.zip"
           },
           {
+            "board": "spicy_e22p_esp32s3",
+            "variantName": "spicy_e22p_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/spicy_e22p_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/spicy_e22p_esp32s3",
+            "mtJson": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "spicy_e22p_i2c",
+            "variantName": "spicy_e22p_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/spicy_e22p_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/spicy_e22p_i2c",
+            "mtJson": "firmware-spicy_e22p_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-spicy_e22p_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-spicy_e22p_i2c-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "spicy_m33_esp32s3",
+            "variantName": "spicy_m33_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/spicy_m33_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/spicy_m33_esp32s3",
+            "mtJson": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.bin"
+          },
+          {
             "board": "station-g2",
             "variantName": "station-g2",
             "platform": "esp32s3",
@@ -839,6 +1772,131 @@
             "mtJson": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.mt.json",
             "factoryBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin",
             "updateBin": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-beam-1w",
+            "variantName": "t-beam-1w",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/t-beam-1w",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/t-beam-1w",
+            "mtJson": "firmware-t-beam-1w-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-beam-1w-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-beam-1w-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-deck",
+            "variantName": "t-deck",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/t-deck",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/t-deck",
+            "mtJson": "firmware-t-deck-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "t-deck-tft",
+            "variantName": "t-deck-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/t-deck-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/t-deck-tft",
+            "mtJson": "firmware-t-deck-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-tft-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tbeam",
+            "variantName": "tbeam",
+            "platform": "esp32",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/tbeam",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/tbeam",
+            "mtJson": "firmware-tbeam-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tbeam-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tbeam-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tbeam-s3-core",
+            "variantName": "tbeam-s3-core",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/tbeam-s3-core",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/tbeam-s3-core",
+            "mtJson": "firmware-tbeam-s3-core-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tbeam-s3-core-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tbeam-s3-core-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tlora-pager",
+            "variantName": "tlora-pager",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/tlora-pager",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/tlora-pager",
+            "mtJson": "firmware-tlora-pager-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tlora-pager-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tlora-pager-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "tlora-t3s3-v1",
+            "variantName": "tlora-t3s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/tlora-t3s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/pr-12680%20-%20Multi%20MQTT/tlora-t3s3",
+            "mtJson": "firmware-tlora-t3s3-v1-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-tlora-t3s3-v1-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-tlora-t3s3-v1-2.8.4.518d1da.bin"
+          }
+        ]
+      },
+      {
+        "id": "alpha-v2.8.4.518d1da/proximity-ota - nRF BLE Proximity OTA",
+        "title": "2.8.4.518d1da/Proximity-OTA",
+        "version": "2.8.4.518d1da",
+        "channel": "alpha",
+        "profile": "proximity-ota - nRF BLE Proximity OTA",
+        "shortProfile": "Proximity-OTA",
+        "summary": "nRF BLE Proximity OTA (USB config only; Peripheral BLE disabled)",
+        "description": "Headless ESP32-S3 NimBLE Central node for proximity BLE DFU updates of nearby nRF52 Meshtastic nodes.\nPeripheral BLE is disabled (USB serial configuration only) and a dedicated `fwstore` partition (`@ 0x230000`) holds staged nRF52 `*-ota.zip` payloads.\n\n* **First install / switching from stock:** Use **Full Erase / Factory Install (`0x0`)** to lay down the custom `fwstore` partition table.\n* **Upgrading an existing Proximity OTA node:** Use **Update Only (`0x10000`)** to preserve `spiffs` keys/NodeDB and `fwstore` payloads.\n* **Staging utility & documentation:** [tylerpieper/meshtastic-nrf-ble-proximity-ota](https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota) (`scripts/stage-proximity-ota.py` and `.github/README.md`) \u2014 pass `--partition-size 0x5D0000` on 8 MB boards or use default `0xDD0000` on 16 MB boards.\n",
+        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/README.md",
+        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
+        "targets": [
+          {
+            "board": "proximity-ota-heltec-capsule-sensor-v3",
+            "variantName": "proximity-ota-heltec-capsule-sensor-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-capsule-sensor-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-capsule-sensor-v3",
+            "mtJson": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-capsule-sensor-v3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-v3",
+            "variantName": "proximity-ota-heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-v3",
+            "mtJson": "firmware-proximity-ota-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-v3-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-v4",
+            "variantName": "proximity-ota-heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-v4",
+            "mtJson": "firmware-proximity-ota-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-v4-2.8.4.518d1da.bin"
+          },
+          {
+            "board": "proximity-ota-heltec-wsl-v3",
+            "variantName": "proximity-ota-heltec-wsl-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/proximity-ota - nRF BLE Proximity OTA/proximity-ota-heltec-wsl-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/proximity-ota%20-%20nRF%20BLE%20Proximity%20OTA/proximity-ota-heltec-wsl-v3",
+            "mtJson": "firmware-proximity-ota-heltec-wsl-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-proximity-ota-heltec-wsl-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-proximity-ota-heltec-wsl-v3-2.8.4.518d1da.bin"
           }
         ]
       },
@@ -856,6 +1914,26 @@
         "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
+            "board": "solarxiao_e22p",
+            "variantName": "solarxiao_e22p",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/solarxiao_e22p",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/solarxiao_e22p",
+            "mtJson": "firmware-solarxiao_e22p-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-solarxiao_e22p-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-solarxiao_e22p-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "spicy_e22p_esp32s3",
+            "variantName": "spicy_e22p_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/spicy_e22p_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/spicy_e22p_esp32s3",
+            "mtJson": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_e22p_esp32s3-2.8.4.518d1da.bin"
+          },
+          {
             "board": "spicy_e22p_i2c",
             "variantName": "spicy_e22p_i2c",
             "platform": "nrf52840",
@@ -864,6 +1942,16 @@
             "mtJson": "firmware-spicy_e22p_i2c-2.8.4.518d1da.mt.json",
             "uf2File": "firmware-spicy_e22p_i2c-2.8.4.518d1da.uf2",
             "otaZip": "firmware-spicy_e22p_i2c-2.8.4.518d1da-ota.zip"
+          },
+          {
+            "board": "spicy_m33_esp32s3",
+            "variantName": "spicy_m33_esp32s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/spicy_m33_esp32s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/spicy_m33_esp32s3",
+            "mtJson": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-spicy_m33_esp32s3-2.8.4.518d1da.bin"
           },
           {
             "board": "spicy_m33_i2c",
