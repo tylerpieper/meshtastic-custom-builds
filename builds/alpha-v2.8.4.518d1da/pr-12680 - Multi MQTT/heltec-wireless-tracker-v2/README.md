@@ -1,7 +1,7 @@
 # PR Build: pr-12680 - Multi MQTT
 
 > **Target Release:** `alpha-v2.8.4.518d1da`  
-> **Generated:** `2026-12-28 00:29:21 UTC`  
+> **Generated:** `2026-12-28 01:30:40 UTC`  
 > **Profile Summary:** Allow MQTT uplinks to uplink multiple copies of packets (with default-broker guard)  
 
 ---
@@ -80,11 +80,13 @@ This PR re-architects `USERPREFS_MQTT_UPLINK_ALL_SEEN` onto current `develop` so
 | [`heltec-v4r8-tft/`](heltec-v4r8-tft/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-heltec-v4-r8-tft-2.8.4.518d1da.bin`, `firmware-heltec-v4-r8-tft-2.8.4.518d1da.factory.bin`, `littlefs-heltec-v4-r8-tft-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`heltec-wireless-tracker-v2/`](heltec-wireless-tracker-v2/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.bin`, `firmware-heltec-wireless-tracker-v2-2.8.4.518d1da.factory.bin`, `littlefs-heltec-wireless-tracker-v2-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`m5stack-cardputer-adv/`](m5stack-cardputer-adv/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-m5stack-cardputer-adv-2.8.4.518d1da.bin`, `firmware-m5stack-cardputer-adv-2.8.4.518d1da.factory.bin`, `littlefs-m5stack-cardputer-adv-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
+| [`picomputer-s3/`](picomputer-s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-picomputer-s3-2.8.4.518d1da.bin`, `firmware-picomputer-s3-2.8.4.518d1da.factory.bin`, `littlefs-picomputer-s3-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`picomputer-s3-tft/`](picomputer-s3-tft/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-picomputer-s3-tft-2.8.4.518d1da.bin`, `firmware-picomputer-s3-tft-2.8.4.518d1da.factory.bin`, `littlefs-picomputer-s3-tft-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`solarxiao_e22p/`](solarxiao_e22p/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.4.518d1da-ota.zip`, `firmware-solarxiao_e22p-2.8.4.518d1da-ota.zip`, `firmware-solarxiao_e22p-2.8.4.518d1da.hex`, `firmware-solarxiao_e22p-2.8.4.518d1da.uf2` |
 | [`spicy_e22p_esp32s3/`](spicy_e22p_esp32s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-spicy_e22p_esp32s3-2.8.4.518d1da.bin`, `firmware-spicy_e22p_esp32s3-2.8.4.518d1da.factory.bin`, `littlefs-spicy_e22p_esp32s3-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`spicy_e22p_i2c/`](spicy_e22p_i2c/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.4.518d1da-ota.zip`, `firmware-spicy_e22p_i2c-2.8.4.518d1da-ota.zip`, `firmware-spicy_e22p_i2c-2.8.4.518d1da.hex`, `firmware-spicy_e22p_i2c-2.8.4.518d1da.uf2` |
 | [`spicy_m33_esp32s3/`](spicy_m33_esp32s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-spicy_m33_esp32s3-2.8.4.518d1da.bin`, `firmware-spicy_m33_esp32s3-2.8.4.518d1da.factory.bin`, `littlefs-spicy_m33_esp32s3-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
+| [`spicy_m33_i2c/`](spicy_m33_i2c/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-v2.8.4.518d1da-ota.zip`, `firmware-spicy_m33_i2c-2.8.4.518d1da-ota.zip`, `firmware-spicy_m33_i2c-2.8.4.518d1da.hex`, `firmware-spicy_m33_i2c-2.8.4.518d1da.uf2` |
 | [`station-g2/`](station-g2/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g2-2.8.4.518d1da.bin`, `firmware-station-g2-2.8.4.518d1da.factory.bin`, `littlefs-station-g2-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`station-g3/`](station-g3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g3-2.8.4.518d1da.bin`, `firmware-station-g3-2.8.4.518d1da.factory.bin`, `littlefs-station-g3-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
 | [`station-g3-waveshare-eth/`](station-g3-waveshare-eth/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin`, `firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin`, `littlefs-station-g3-waveshare-eth-2.8.4.518d1da.bin`, `mt-esp32s3-ota.bin` |
