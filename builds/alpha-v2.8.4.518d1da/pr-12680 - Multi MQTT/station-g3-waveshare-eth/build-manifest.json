@@ -10,7 +10,7 @@
   "local_patches": "station-g3-eth-ota.patch",
   "build_flags": "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1",
   "upstream_commit": "518d1da5acdee1ac7d61f186f7c8f7dc87c5210a",
-  "build_timestamp": "2026-12-27T13:37:25Z",
+  "build_timestamp": "2026-12-29T21:13:43Z",
   "output_subpath": "builds/alpha-v2.8.4.518d1da/pr-12680 - Multi MQTT/station-g3-waveshare-eth",
   "artifacts": [
     "device-install.bat",
