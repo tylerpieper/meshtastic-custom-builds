@@ -1,7 +1,7 @@
 # Custom Build: inkhud - Tucson Map
 
 > **Target Release:** `alpha-v2.8.4.518d1da`  
-> **Generated:** `2026-12-29 21:14:32 UTC`  
+> **Generated:** `2026-12-30 08:20:57 UTC`  
 > **Profile Summary:** InkHUD with offline Tucson map tiles for Heltec MeshPocket (10k & 5k)  
 
 ---
