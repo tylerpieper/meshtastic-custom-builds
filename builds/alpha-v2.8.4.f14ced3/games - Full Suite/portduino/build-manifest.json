@@ -1,0 +1,21 @@
+{
+  "tag": "v2.8.4.f14ced3",
+  "channel": "alpha",
+  "build_type": "games - Full Suite",
+  "variant_name": "portduino",
+  "pio_env": "native",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "games-conditional.patch",
+  "build_flags": "-D BASEUI_HAS_GAMES=1",
+  "upstream_commit": "f14ced3b2a4dbf7afbbf58fc460f278cdaf3298b",
+  "build_timestamp": "2026-12-31T19:23:57Z",
+  "output_subpath": "builds/alpha-v2.8.4.f14ced3/games - Full Suite/portduino",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh"
+  ]
+}

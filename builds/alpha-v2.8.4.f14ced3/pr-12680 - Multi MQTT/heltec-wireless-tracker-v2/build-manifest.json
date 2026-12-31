@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.f14ced3",
+  "channel": "alpha",
+  "build_type": "pr-12680 - Multi MQTT",
+  "variant_name": "heltec-wireless-tracker-v2",
+  "pio_env": "heltec-wireless-tracker-v2",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "12680",
+  "local_patches": "",
+  "build_flags": "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1",
+  "upstream_commit": "f14ced3b2a4dbf7afbbf58fc460f278cdaf3298b",
+  "build_timestamp": "2026-12-31T19:49:02Z",
+  "output_subpath": "builds/alpha-v2.8.4.f14ced3/pr-12680 - Multi MQTT/heltec-wireless-tracker-v2",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-wireless-tracker-v2-2.8.4.f14ced3.bin",
+    "firmware-heltec-wireless-tracker-v2-2.8.4.f14ced3.factory.bin",
+    "firmware-heltec-wireless-tracker-v2-2.8.4.f14ced3.mt.json",
+    "littlefs-heltec-wireless-tracker-v2-2.8.4.f14ced3.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}

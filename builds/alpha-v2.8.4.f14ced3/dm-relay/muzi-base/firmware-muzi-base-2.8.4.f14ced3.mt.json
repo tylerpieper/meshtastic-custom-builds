@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "muzi-base",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-muzi-base-2.8.4.f14ced3.elf",
+      "md5": "94ecbd47066a3ffcad400a2ea8c950ae",
+      "bytes": 1239488
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.f14ced3.hex",
+      "md5": "9a2c6a51ade86ebbefccbbb4e069ee5f",
+      "bytes": 2142071
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.f14ced3.uf2",
+      "md5": "7f28b49228650a986a4a4df8ec163058",
+      "bytes": 1523200
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.f14ced3-ota.zip",
+      "md5": "49054244a834ca3b9233ef86fabcba8b",
+      "bytes": 762483
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96568,
+  "flash_bytes": 761536,
+  "hwModel": 93,
+  "hwModelSlug": "MUZI_BASE",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "muzi BASE",
+  "supportLevel": 1,
+  "images": [
+    "muzi_base.svg"
+  ],
+  "tags": [
+    "muzi"
+  ],
+  "requiresDfu": true
+}
