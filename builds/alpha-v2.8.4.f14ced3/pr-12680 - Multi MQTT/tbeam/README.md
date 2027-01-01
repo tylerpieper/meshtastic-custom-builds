@@ -1,7 +1,7 @@
 # PR Build: pr-12680 - Multi MQTT
 
 > **Target Release:** `alpha-v2.8.4.f14ced3`  
-> **Generated:** `2027-01-01 00:09:03 UTC`  
+> **Generated:** `2027-01-01 04:05:26 UTC`  
 > **Profile Summary:** Allow MQTT uplinks to uplink multiple copies of packets (with default-broker guard)  
 
 ---

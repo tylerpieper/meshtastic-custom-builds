@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "heltec-mesh-node-t1",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-node-t1-2.8.4.f14ced3.elf",
+      "md5": "5398adda3762ecb910d7733828e07f90",
+      "bytes": 1225440
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t1-2.8.4.f14ced3.hex",
+      "md5": "99785b3db95250e9837c1cda78b3e7a5",
+      "bytes": 2120786
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t1-2.8.4.f14ced3.uf2",
+      "md5": "01947d33f304cb2390407c3779f1ffcf",
+      "bytes": 1508352
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t1-2.8.4.f14ced3-ota.zip",
+      "md5": "d183c913f84777a1e0855b2b5776eadb",
+      "bytes": 754975
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97376,
+  "flash_bytes": 753968,
+  "hwModel": 133,
+  "hwModelSlug": "HELTEC_MESH_NODE_T1",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec Mesh Node T1",
+  "supportLevel": 1,
+  "images": [
+    "heltec-meshnode-t1.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}
