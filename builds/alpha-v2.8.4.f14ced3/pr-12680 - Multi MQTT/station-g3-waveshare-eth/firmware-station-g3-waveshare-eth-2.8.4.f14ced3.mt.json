@@ -7,23 +7,23 @@
   "files": [
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.elf",
-      "md5": "2958f2a437562d677d32d107309e301d",
-      "bytes": 49609768
+      "md5": "85365d2f7b1d9eadfb9722a12b493d76",
+      "bytes": 49573316
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.bin",
-      "md5": "e47bf3ff1a1054184632db2e7c04e2ee",
-      "bytes": 2405664,
+      "md5": "2c2bf558a22aad5f41512a882aaf1226",
+      "bytes": 2405088,
       "part_name": "app0"
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.factory.bin",
-      "md5": "bc91406c73559a3edaf413d6674201cf",
-      "bytes": 2471200
+      "md5": "8552f649daa58fd4b01aef25c7698976",
+      "bytes": 2470624
     },
     {
       "name": "littlefs-station-g3-waveshare-eth-2.8.4.f14ced3.bin",
-      "md5": "543415356593a0d0a6c750e5ca5d047c",
+      "md5": "90eb3a6a61d303d52aaa8dc5dc9bd2f2",
       "bytes": 3538944,
       "part_name": "spiffs"
     },
@@ -37,7 +37,7 @@
   "has_mui": false,
   "has_inkhud": false,
   "ram_bytes": 100696,
-  "flash_bytes": 2430487,
+  "flash_bytes": 2429915,
   "part": [
     {
       "name": "nvs",

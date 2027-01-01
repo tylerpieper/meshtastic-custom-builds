@@ -10,7 +10,7 @@
   "local_patches": "station-g3-eth-ota.patch",
   "build_flags": "",
   "upstream_commit": "f14ced3b2a4dbf7afbbf58fc460f278cdaf3298b",
-  "build_timestamp": "2026-12-31T20:00:32Z",
+  "build_timestamp": "2027-01-01T00:08:23Z",
   "output_subpath": "builds/alpha-v2.8.4.f14ced3/vanilla/station-g3-waveshare-eth",
   "artifacts": [
     "device-install.bat",
