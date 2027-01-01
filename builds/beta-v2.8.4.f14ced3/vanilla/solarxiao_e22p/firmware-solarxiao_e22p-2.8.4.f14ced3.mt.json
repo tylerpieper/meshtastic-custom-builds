@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "solarxiao_e22p",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-solarxiao_e22p-2.8.4.f14ced3.elf",
+      "md5": "5a0981e0266b66bfc7bc88d05354a6f2",
+      "bytes": 1206076
+    },
+    {
+      "name": "firmware-solarxiao_e22p-2.8.4.f14ced3.hex",
+      "md5": "5d1f7bab1040e08edaa441b8bdc51c2a",
+      "bytes": 2082086
+    },
+    {
+      "name": "firmware-solarxiao_e22p-2.8.4.f14ced3.uf2",
+      "md5": "1bc812b7185a9478efbdfbe36877791d",
+      "bytes": 1480704
+    },
+    {
+      "name": "firmware-solarxiao_e22p-2.8.4.f14ced3-ota.zip",
+      "md5": "d332d628a47afab34492cb6b757365d7",
+      "bytes": 741184
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97144,
+  "flash_bytes": 740208,
+  "hwModel": 88,
+  "hwModelSlug": "XIAO_NRF52_KIT",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "SolarXiao Advanced E22P",
+  "supportLevel": 1,
+  "images": [
+    "seeed_xiao_nrf52_kit.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

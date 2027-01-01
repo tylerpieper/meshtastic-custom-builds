@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "spicy_e22p_esp32s3",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-spicy_e22p_esp32s3-2.8.4.f14ced3.elf",
+      "md5": "bacd7ed12596f165ba0f167fbf0585ef",
+      "bytes": 48993944
+    },
+    {
+      "name": "firmware-spicy_e22p_esp32s3-2.8.4.f14ced3.bin",
+      "md5": "49daee0459f36053d9f5b9e92e47f5b6",
+      "bytes": 2330224,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-spicy_e22p_esp32s3-2.8.4.f14ced3.factory.bin",
+      "md5": "46b22c003023ebe068cfe0fc1a4bf167",
+      "bytes": 2395760
+    },
+    {
+      "name": "littlefs-spicy_e22p_esp32s3-2.8.4.f14ced3.bin",
+      "md5": "ac4acc872fdf5b1ac04f3d8475a2818b",
+      "bytes": 1572864,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100300,
+  "flash_bytes": 2355039,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x330000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x340000",
+      "size": "0x330000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x670000",
+      "size": "0x180000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0x7F0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 81,
+  "hwModelSlug": "SEEED_XIAO_S3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "XXtra Spicy E22P ESP32-S3",
+  "supportLevel": 1,
+  "images": [
+    "seeed-xiao-s3.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "8MB"
+}

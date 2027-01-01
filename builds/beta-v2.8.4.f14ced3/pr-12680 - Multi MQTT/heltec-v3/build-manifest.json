@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.f14ced3",
+  "channel": "beta",
+  "build_type": "pr-12680 - Multi MQTT",
+  "variant_name": "heltec-v3",
+  "pio_env": "heltec-v3",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "12680",
+  "local_patches": "",
+  "build_flags": "-D USERPREFS_MQTT_UPLINK_ALL_SEEN=1",
+  "upstream_commit": "f14ced3b2a4dbf7afbbf58fc460f278cdaf3298b",
+  "build_timestamp": "2027-01-01T19:45:33Z",
+  "output_subpath": "builds/beta-v2.8.4.f14ced3/pr-12680 - Multi MQTT/heltec-v3",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-v3-2.8.4.f14ced3.bin",
+    "firmware-heltec-v3-2.8.4.f14ced3.factory.bin",
+    "firmware-heltec-v3-2.8.4.f14ced3.mt.json",
+    "littlefs-heltec-v3-2.8.4.f14ced3.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
