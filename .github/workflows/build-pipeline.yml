@@ -45,8 +45,10 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       has_builds: ${{ steps.resolver.outputs.has_builds }}
+      has_promotions: ${{ steps.resolver.outputs.has_promotions }}
       matrix: ${{ steps.resolver.outputs.matrix }}
       active_folders: ${{ steps.resolver.outputs.active_folders }}
+      promotions: ${{ steps.resolver.outputs.promotions }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -411,7 +413,7 @@ jobs:
   publish-and-prune:
     name: Publish Builds & Prune Outdated
     needs: [plan, compile]
-    if: always() && (needs.plan.outputs.has_builds == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
+    if: always() && (needs.plan.outputs.has_builds == 'true' || needs.plan.outputs.has_promotions == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -429,6 +431,11 @@ jobs:
         run: |
           python3 -m pip install --upgrade pip
           pip install pyyaml
+
+      - name: Promote existing release builds across channels
+        if: needs.plan.outputs.has_promotions == 'true'
+        run: |
+          python3 scripts/promote_builds.py --promotions '${{ needs.plan.outputs.promotions }}'
 
       - name: Download all compiled artifacts
         if: needs.plan.outputs.has_builds == 'true'

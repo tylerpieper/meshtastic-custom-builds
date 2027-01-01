@@ -270,7 +270,7 @@ def load_active_folders(
         from resolve_matrix import load_build_config, resolve_plan
 
         config = load_build_config(config_path)
-        _, active_folders = resolve_plan(config=config, repo_root=repo_root)
+        _, active_folders, _ = resolve_plan(config=config, repo_root=repo_root)
         return active_folders
     except Exception as err:
         print(f"[WARN] Could not recalculate active_folders: {err}", file=sys.stderr)

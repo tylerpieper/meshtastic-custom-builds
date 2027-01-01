@@ -177,6 +177,29 @@ def is_build_complete(output_subpath: Path) -> bool:
     return manifest.is_file()
 
 
+def is_build_available(
+    repo_root: Path,
+    subpath: str,
+    tag: str,
+    channel: str,
+    promotion_source_by_tag: Dict[str, str],
+) -> bool:
+    """
+    Checks if a build is already complete at the target subpath, or in an
+    existing cross-channel release folder queued for promotion.
+    """
+    if is_build_complete(repo_root / subpath):
+        return True
+    src_folder = promotion_source_by_tag.get(tag)
+    if src_folder:
+        target_prefix = f"builds/{channel}-{tag}/"
+        if subpath.startswith(target_prefix):
+            alt_subpath = f"builds/{src_folder}/{subpath[len(target_prefix):]}"
+            if is_build_complete(repo_root / alt_subpath):
+                return True
+    return False
+
+
 def matches_target_variant(name: str, pio_env: str, target: Optional[str]) -> bool:
     """Checks whether a variant matches the requested target_variant filter."""
     if not target:
@@ -191,11 +214,12 @@ def resolve_plan(
     force_tag: Optional[str] = None,
     force_rebuild: bool = False,
     target_variant: Optional[str] = None,
-) -> Tuple[List[Dict[str, Any]], List[str]]:
+) -> Tuple[List[Dict[str, Any]], List[str], List[Dict[str, str]]]:
     """
     Computes:
-      1. active_folders: release directory names that must be kept under ./builds/
-      2. matrix_items: compile jobs needed for GitHub Actions
+      1. matrix_items: compile jobs needed for GitHub Actions
+      2. active_folders: release directory names that must be kept under ./builds/
+      3. promotions: existing release folders to move/relabel across channels without rebuilding
     """
     release_channels = config.get("release_channels", {})
     retention = config.get("retention", {})
@@ -285,6 +309,30 @@ def resolve_plan(
     # Active folders that retention should preserve (e.g. ['alpha-v2.8.1.8e6a88d', 'beta-v2.7.26.54e0d8d'])
     active_folders = [f"{ch}-{tag}" for tag, ch in active_targets.items()]
 
+    # Detect tags that already exist under a different channel folder so they can be promoted without recompiling
+    promotions: List[Dict[str, str]] = []
+    promotion_source_by_tag: Dict[str, str] = {}
+    if not force_rebuild and builds_dir.is_dir():
+        active_folder_set = set(active_folders)
+        for tag, channel in active_targets.items():
+            to_folder = f"{channel}-{tag}"
+            for other_ch in ("alpha", "beta", "pinned"):
+                if other_ch == channel:
+                    continue
+                from_folder = f"{other_ch}-{tag}"
+                if from_folder in active_folder_set:
+                    continue
+                if (builds_dir / from_folder).is_dir():
+                    promotions.append({
+                        "from_folder": from_folder,
+                        "to_folder": to_folder,
+                        "tag": tag,
+                        "from_channel": other_ch,
+                        "to_channel": channel,
+                    })
+                    promotion_source_by_tag[tag] = from_folder
+                    break
+
     matrix_items: List[Dict[str, Any]] = []
 
     for tag, channel in active_targets.items():
@@ -317,7 +365,7 @@ def resolve_plan(
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
-                if force_rebuild or not is_build_complete(repo_root / subpath):
+                if force_rebuild or not is_build_available(repo_root, subpath, tag, channel, promotion_source_by_tag):
                     matrix_items.append(item)
 
         # B. Upstream variants with build_vanilla: true
@@ -346,7 +394,7 @@ def resolve_plan(
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
-                if force_rebuild or not is_build_complete(repo_root / subpath):
+                if force_rebuild or not is_build_available(repo_root, subpath, tag, channel, promotion_source_by_tag):
                     matrix_items.append(item)
 
         # 2. Custom profile builds (PRs, Patches, Games, etc.)
@@ -439,10 +487,10 @@ def resolve_plan(
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
-                if force_rebuild or not is_build_complete(repo_root / subpath):
+                if force_rebuild or not is_build_available(repo_root, subpath, tag, channel, promotion_source_by_tag):
                     matrix_items.append(item)
 
-    return matrix_items, active_folders
+    return matrix_items, active_folders, promotions
 
 
 def main() -> None:
@@ -466,7 +514,7 @@ def main() -> None:
     config_path = repo_root / args.config
 
     config = load_build_config(config_path)
-    matrix_items, active_folders = resolve_plan(
+    matrix_items, active_folders, promotions = resolve_plan(
         config=config,
         repo_root=repo_root,
         force_tag=args.force_tag.strip() or None,
@@ -475,17 +523,23 @@ def main() -> None:
     )
 
     has_builds = "true" if len(matrix_items) > 0 else "false"
+    has_promotions = "true" if len(promotions) > 0 else "false"
     matrix_json = json.dumps({"include": matrix_items}, separators=(",", ":"))
     active_folders_json = json.dumps(active_folders, separators=(",", ":"))
+    promotions_json = json.dumps(promotions, separators=(",", ":"))
 
     print("=" * 60)
     print("Meshtastic Build Matrix Resolver")
     print("=" * 60)
     print(f"Active Folders ({len(active_folders)}): {active_folders}")
+    print(f"Pending Promotions ({len(promotions)}):")
+    for promo in promotions:
+        print(f"  - {promo['from_folder']} -> {promo['to_folder']}")
     print(f"Pending Builds ({len(matrix_items)}):")
     for item in matrix_items:
         print(f"  - [{item['channel']}] {item['tag']} | {item['variant_name']} ({item['build_type']}) -> {item['output_subpath']}")
     print(f"has_builds: {has_builds}")
+    print(f"has_promotions: {has_promotions}")
     print("=" * 60)
 
     # Write to GITHUB_OUTPUT if available
@@ -493,8 +547,10 @@ def main() -> None:
     if gh_output_file:
         with open(gh_output_file, "a", encoding="utf-8") as gh_out:
             gh_out.write(f"has_builds={has_builds}\n")
+            gh_out.write(f"has_promotions={has_promotions}\n")
             gh_out.write(f"matrix={matrix_json}\n")
             gh_out.write(f"active_folders={active_folders_json}\n")
+            gh_out.write(f"promotions={promotions_json}\n")
         print(f"Wrote outputs to GITHUB_OUTPUT ({gh_output_file})")
 
 
