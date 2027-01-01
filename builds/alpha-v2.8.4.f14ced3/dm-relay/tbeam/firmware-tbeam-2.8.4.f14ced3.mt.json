@@ -1,0 +1,95 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "tbeam",
+  "mcu": "esp32",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-tbeam-2.8.4.f14ced3.elf",
+      "md5": "6a9b43e0ac9f64268933861aaf27a919",
+      "bytes": 41898696
+    },
+    {
+      "name": "firmware-tbeam-2.8.4.f14ced3.bin",
+      "md5": "11a0cfafe7ee637003d9561e3f78b8a2",
+      "bytes": 2096576,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-tbeam-2.8.4.f14ced3.factory.bin",
+      "md5": "e1bd23c5371d09835ce16bd7e7ae72b9",
+      "bytes": 2162112
+    },
+    {
+      "name": "littlefs-tbeam-2.8.4.f14ced3.bin",
+      "md5": "f3d6c71e5757adc474b82e54721e22ae",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32-ota.bin",
+      "md5": "819bdafb17b494df74547ae99c01fb63",
+      "bytes": 642048,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 109852,
+  "flash_bytes": 2121258,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 4,
+  "hwModelSlug": "TBEAM",
+  "architecture": "esp32",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Beam",
+  "supportLevel": 3,
+  "images": [
+    "tbeam.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ]
+}

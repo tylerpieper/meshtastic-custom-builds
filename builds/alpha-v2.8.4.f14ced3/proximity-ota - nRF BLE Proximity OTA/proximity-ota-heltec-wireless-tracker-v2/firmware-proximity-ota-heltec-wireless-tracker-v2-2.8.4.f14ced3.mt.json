@@ -1,0 +1,84 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "proximity-ota-heltec-wireless-tracker-v2",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.4.f14ced3.elf",
+      "md5": "ac1c8be0f6b0ef82703d503b7388844a",
+      "bytes": 27007440
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.4.f14ced3.bin",
+      "md5": "157e22f4a548c46014cc1c9b5ed3f50b",
+      "bytes": 1020384,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-proximity-ota-heltec-wireless-tracker-v2-2.8.4.f14ced3.factory.bin",
+      "md5": "dc53c56d3d51b14145f5105ab210f6b0",
+      "bytes": 1085920
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88864,
+  "flash_bytes": 1020455,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "phy_init",
+      "type": "data",
+      "subtype": "phy",
+      "offset": "0x00E000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "factory",
+      "type": "app",
+      "subtype": "factory",
+      "offset": "0x010000",
+      "size": "0x200000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x210000",
+      "size": "0x020000",
+      "flags": ""
+    },
+    {
+      "name": "fwstore",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x230000",
+      "size": "0x5D0000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 113,
+  "hwModelSlug": "HELTEC_WIRELESS_TRACKER_V2",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec Wireless Tracker V2 nRF BLE Proximity OTA",
+  "supportLevel": 3,
+  "images": [
+    "heltec_wireless_tracker_v2.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "partitionScheme": "8MB"
+}
